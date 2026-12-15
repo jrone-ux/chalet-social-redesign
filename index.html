@@ -321,6 +321,11 @@ footer .legal a{text-decoration:none} footer .legal a:hover{color:var(--gold)}
   .brand small{display:none}
   .review{flex-direction:column}
 }
+
+/* tablet + phone polish */
+.hero h1 .ln>span{text-wrap:balance}
+@media (min-width:641px) and (max-width:860px){footer .row2{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (hover:none),(max-width:860px){.stepper button{width:40px;height:40px;font-size:19px}}
 </style>
 </head>
 <body>
