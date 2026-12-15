@@ -41,7 +41,6 @@ The Glow Weekend registration form does not work in a preview. It sends to `regi
 
 - Ryan's sign-off on the preview.
 - The exact March 2027 dates for the Glow Weekend. The page currently says "exact dates coming soon".
-- Confirmation of the spelling of `ryanjangott@gmail.com`.
 - The Shanty Creek room-block link for the "Where to stay" button, which is greyed out until then.
 - The hotel name: Lakeside or Lakeview.
 - Which email the Contact page should use (stay@ or jenna@), and the right address. The live Contact page differs from the rest of the site.
