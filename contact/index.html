@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Chalet Social, Bellaire, Michigan</title>
+<meta name="description" content="Contact Chalet Social: call or text (586) 557-3377, email jenna@chaletsocial.com, or send a message about dates, groups or the Hugo Glow Weekend. 2095 North Schuss Mountain Drive, Bellaire, MI.">
+<link rel="icon" href="../images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../images/front-lit.jpg">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --night:#1f2414; --forest:#2f3522; --olive:#4a5230; --moss:#616a45;
+  --gold:#e0bd86; --glow:#b8864b; --gold-ink:#9a6c33; --wood:#a07a45;
+  --cream:#fcf8f1; --linen:#f1e8d8; --mist:#e4e0d2; --ink:#2b2a24; --muted:#5a5548; --error:#9b3b24;
+  --font:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+  --max:1240px; --gut:clamp(20px,5vw,64px);
+  --r-lg:28px; --r:20px; --r-sm:14px;
+  --shadow:0 24px 60px -28px rgba(31,36,20,.45);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 15.5px/1.7 var(--font);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,ul,dl,dd,fieldset{margin:0}
+fieldset{border:0;padding:0;min-width:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+button,input,textarea{font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:12px;z-index:100;background:var(--gold);color:var(--night);padding:10px 16px;border-radius:999px;font-weight:600}
+.skip:focus{left:12px}
+.wrap{width:100%;max-width:calc(var(--max) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+section[id]{scroll-margin-top:90px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* type */
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 12px/1.3 var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:16px}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:currentColor;flex:none}
+.on-dark .eyebrow,.hero .eyebrow{color:var(--gold)}
+h2{font:700 clamp(28px,3vw,42px)/1.15 var(--font);letter-spacing:-.02em;color:var(--night)}
+h2 em,h1 em{font-style:normal;color:var(--gold-ink)}
+.on-dark h2{color:var(--cream)} .on-dark h2 em,.hero h1 em{color:var(--gold)}
+.lede{color:var(--muted);max-width:58ch}
+.on-dark .lede{color:var(--mist)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:1.5px solid transparent;
+  font:600 14px/1 var(--font);text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn svg{width:16px;height:16px;flex:none;transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-gold{background:linear-gradient(135deg,#efd6a8,#d6a965);color:var(--night);box-shadow:0 10px 28px -12px rgba(214,169,101,.9)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(214,169,101,1)}
+.btn-line{border-color:var(--wood);color:var(--night);background:transparent}
+.btn-line:hover{background:var(--night);border-color:var(--night);color:var(--cream)}
+.btn-ghost{border-color:rgba(252,248,241,.35);color:var(--cream);background:transparent}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;color:var(--cream);transition:background .35s,box-shadow .35s,padding .35s;padding:18px 0}
+.top.solid{background:rgba(31,36,20,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px -18px rgba(0,0,0,.6);padding:10px 0}
+.top .wrap{display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand img{width:46px;height:46px;border-radius:10px;background:var(--cream);padding:3px;object-fit:contain}
+.brand b{display:block;font:700 18px/1.1 var(--font);letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font:500 11px/1.3 var(--font);letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.nav{display:flex;gap:30px;margin:0 auto}
+.nav a{font:500 14px/1 var(--font);text-decoration:none;padding:10px 0;position:relative;opacity:.9;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transition:transform .3s var(--ease)}
+.nav a:hover,.nav a[aria-current]{opacity:1}
+.nav a:hover::after,.nav a[aria-current]::after{transform:scaleX(1)}
+.cta{display:flex;gap:10px;flex:none}
+.top .btn{min-height:44px;padding:0 20px;font-size:13px}
+.menu-btn{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(252,248,241,.35);background:transparent;color:var(--cream);cursor:pointer;place-items:center}
+.menu-btn i,.menu-btn i::before,.menu-btn i::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:transform .3s,background .2s}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0}
+.menu-btn i::before{top:-6px} .menu-btn i::after{top:6px}
+.menu-btn[aria-expanded=true] i{background:transparent}
+.menu-btn[aria-expanded=true] i::before{transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded=true] i::after{transform:translateY(-6px) rotate(-45deg)}
+.nav .m-only{display:none}
+
+/* hero (a little shorter: this page is about getting in touch) */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--night);color:var(--cream);
+  min-height:min(720px,calc(100svh - 80px));padding:150px 0 150px;display:flex;align-items:center;border-radius:0 0 50% 50% / 0 0 72px 72px}
+.hero .pic{position:absolute;top:0;bottom:0;right:0;width:66%;z-index:-2;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero .shade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  linear-gradient(90deg,rgba(31,36,20,.97) 0%,rgba(31,36,20,.78) 34%,rgba(31,36,20,0) 64%),
+  linear-gradient(180deg,rgba(31,36,20,.65) 0%,rgba(31,36,20,0) 24%),
+  linear-gradient(0deg,rgba(31,36,20,.5) 0%,rgba(31,36,20,0) 30%)}
+.hero-copy{max-width:720px}
+.hero h1{font:800 clamp(40px,5.2vw,74px)/1.04 var(--font);letter-spacing:-.035em}
+@media (min-width:861px){.hero h1 .ln>span{white-space:nowrap}}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block}
+.hero .sub{margin-top:24px;font-size:17px;line-height:1.65;color:var(--mist);max-width:46ch}
+.hero .acts{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.tour{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font:600 14px/1 var(--font);color:var(--cream)}
+.tour i{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);transition:background .25s,color .25s}
+.tour i svg{width:17px;height:17px}
+.tour:hover i{background:var(--gold);color:var(--night)}
+
+/* facts bar: every way to reach us, one click each */
+.facts-wrap{position:relative;z-index:5;margin-top:-86px}
+.facts{background:linear-gradient(180deg,#2a3119,#1c2112);color:var(--cream);border-radius:var(--r-lg);box-shadow:0 30px 70px -30px rgba(20,24,12,.75);
+  border:1px solid rgba(224,189,134,.16);padding:20px 14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{display:flex;align-items:center;gap:16px;padding:10px 20px;min-width:0;position:relative;border-radius:var(--r-sm);text-decoration:none;transition:background .25s}
+a.fact:hover{background:rgba(252,248,241,.05)}
+a.fact:hover .ic{background:var(--gold);color:var(--night)}
+.fact+.fact::before{content:"";position:absolute;left:0;top:14%;bottom:14%;width:1px;background:rgba(252,248,241,.14)}
+.ic{width:50px;height:50px;flex:none;border-radius:50%;background:rgba(224,189,134,.12);color:var(--gold);display:grid;place-items:center;transition:background .25s,color .25s}
+.ic svg{width:22px;height:22px}
+.fact b{display:block;font:700 15px/1.3 var(--font)}
+.fact div>span{display:block;font:500 12.5px/1.45 var(--font);color:#c9c4b3;margin-top:2px;overflow-wrap:anywhere}
+.fact div>span a{color:var(--gold);text-decoration:none}
+.fact div>span a:hover{text-decoration:underline}
+
+/* sections */
+.sec{padding:clamp(80px,9vw,120px) 0 0}
+
+/* message + hosts */
+.talk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4.4fr);gap:clamp(20px,3vw,36px);align-items:start}
+.form-card{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);padding:clamp(26px,3.6vw,50px);position:relative;overflow:hidden}
+.form-card h2{margin-bottom:10px}
+#msgForm>.lede{margin-bottom:28px}
+.lbl{display:block;font:600 13px/1.3 var(--font);color:var(--ink);margin-bottom:9px}
+.lbl small{font-weight:500;color:var(--muted);margin-left:6px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--linen);border-radius:999px;margin-bottom:24px}
+.seg label{flex:1 1 auto;position:relative}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;font:600 13.5px/1.2 var(--font);color:var(--muted);text-align:center;transition:background .3s var(--ease),color .3s,box-shadow .3s}
+.seg span svg{width:16px;height:16px;flex:none}
+.seg input:checked+span{background:var(--night);color:var(--cream);box-shadow:0 8px 20px -10px rgba(31,36,20,.8)}
+.seg input:checked+span svg{color:var(--gold)}
+.seg input:focus-visible+span{outline:2px solid var(--gold-ink);outline-offset:2px}
+.seg label:hover input:not(:checked)+span{color:var(--ink)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 18px;margin-bottom:18px}
+.row.three{grid-template-columns:minmax(0,1.2fr) minmax(0,1.2fr) minmax(0,.8fr)}
+.field{min-width:0}
+.field input,.field textarea{width:100%;min-height:52px;border:1.5px solid var(--mist);border-radius:var(--r-sm);padding:13px 16px;font:500 15px/1.4 var(--font);background:var(--cream);color:var(--ink);
+  transition:border-color .2s,box-shadow .2s,background .2s;-webkit-appearance:none;appearance:none}
+.field textarea{min-height:150px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#9a9483}
+.field input:hover,.field textarea:hover{border-color:#cfc8b6}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--gold-ink);background:#fff;box-shadow:0 0 0 4px rgba(224,189,134,.32)}
+.field.bad input,.field.bad textarea{border-color:var(--error);background:#fff}
+.field .err{display:none;margin-top:7px;font:600 12.5px/1.4 var(--font);color:var(--error)}
+.field.bad .err{display:block}
+.stay{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s var(--ease),opacity .35s ease}
+.stay>div{overflow:hidden;min-height:0}
+.stay.off{grid-template-rows:0fr;opacity:0}
+.send{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:8px}
+.send p{font-size:13px;line-height:1.55;color:var(--muted);max-width:40ch}
+.send p b{color:var(--ink)}
+
+/* the "message ready" state */
+.done{display:none;text-align:center;padding:clamp(20px,4vw,40px) 0}
+.form-card.sent form{display:none}
+.form-card.sent .done{display:block;animation:rise .6s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.done .seal{width:84px;height:84px;margin:0 auto 22px;border-radius:50%;background:var(--night);color:var(--gold);display:grid;place-items:center;box-shadow:0 18px 40px -18px rgba(31,36,20,.8)}
+.done .seal svg{width:34px;height:34px;stroke-dasharray:30;stroke-dashoffset:30;animation:tick .7s var(--ease) .35s forwards}
+@keyframes tick{to{stroke-dashoffset:0}}
+.done h2{margin-bottom:12px}
+.done .lede{margin:0 auto 26px;max-width:46ch}
+.done .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.done .note{margin-top:16px;font-size:13px;color:var(--muted);min-height:1.5em}
+
+.hosts{background:var(--night);color:var(--cream);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);position:sticky;top:96px}
+.hosts .ph{aspect-ratio:4/3;overflow:hidden}
+.hosts .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hosts .txt{padding:clamp(24px,2.6vw,34px)}
+.hosts h3{font:700 20px/1.3 var(--font);margin-bottom:10px}
+.hosts blockquote{font:500 14.5px/1.65 var(--font);color:var(--mist)}
+.lines{margin-top:22px;border-top:1px solid rgba(252,248,241,.12)}
+.lines li{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(252,248,241,.12)}
+.lines .ic{width:40px;height:40px}
+.lines .ic svg{width:18px;height:18px}
+.lines small{display:block;font:600 11.5px/1.3 var(--font);letter-spacing:.08em;text-transform:uppercase;color:#a9a493}
+.lines a{font:600 14.5px/1.4 var(--font);text-decoration:none;color:var(--cream);overflow-wrap:anywhere}
+.lines a:hover{color:var(--gold)}
+.hosts .social{margin-top:20px}
+
+/* quick answers */
+.answers{background:var(--linen);border-radius:var(--r-lg);padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,8fr);gap:24px clamp(24px,4vw,56px);align-items:center}
+.answers h2{font-size:clamp(24px,2.4vw,32px)}
+.answers .more{margin-top:18px}
+.qa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.qa li{background:var(--cream);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px}
+.qa .ic{width:44px;height:44px;background:var(--night);color:var(--gold)}
+.qa .ic svg{width:20px;height:20px}
+.qa b{display:block;font:700 15px/1.3 var(--font);color:var(--night)}
+.qa div>span{display:block;font-size:13px;line-height:1.5;color:var(--muted);margin-top:4px}
+
+/* map */
+.map{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);background:var(--linen);height:clamp(380px,42vw,500px)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.75) sepia(.12)}
+.map .card{position:absolute;left:24px;bottom:24px;max-width:min(440px,calc(100% - 48px));background:#fff;border-radius:var(--r);padding:20px 22px;display:flex;align-items:center;gap:16px;box-shadow:0 18px 40px -20px rgba(31,36,20,.6);flex-wrap:wrap}
+.map .card .ic{background:var(--linen);color:var(--gold-ink);width:46px;height:46px}
+.map .card .ic svg{width:21px;height:21px}
+.map .card>div{flex:1 1 240px;min-width:0}
+.map .card b{display:block;font:700 15px/1.3 var(--font);color:var(--night)}
+.map .card div>span{display:block;font-size:13px;color:var(--muted)}
+.map .card .btn{min-height:44px;padding:0 20px;font-size:13px}
+
+/* footer */
+footer{margin-top:clamp(80px,9vw,120px);background:var(--night);color:var(--mist);padding:56px 0 28px}
+footer .row1{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid rgba(252,248,241,.1)}
+footer .brand{color:var(--cream)}
+.social{display:flex;gap:10px}
+.social a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(252,248,241,.25);display:grid;place-items:center;color:var(--cream);transition:background .2s,color .2s,border-color .2s}
+.social a:hover{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.social svg{width:18px;height:18px}
+footer .row2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:36px 0}
+footer h4{font:700 13px/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+footer .row2 li{font-size:14px;line-height:1.5;margin-bottom:10px}
+footer .row2 a{text-decoration:none}
+footer .row2 a:hover{color:var(--gold)}
+footer .legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:1px solid rgba(252,248,241,.1);font-size:13px;color:#a9a493}
+footer .legal a{text-decoration:none} footer .legal a:hover{color:var(--gold)}
+
+/* motion: page-load */
+.js .hero .photo{transform:scale(1.1);filter:brightness(.7)}
+.js .hero .eyebrow,.js .hero .sub,.js .hero .acts,.js .facts{opacity:0;transform:translateY(16px)}
+.js .hero h1 .ln>span{transform:translateY(108%)}
+.js .top{opacity:0}
+.lit .hero .photo{transform:none;filter:none;transition:transform 6s cubic-bezier(.2,.6,.2,1),filter 2.2s ease}
+.lit .hero h1 .ln>span{transform:none;transition:transform 1.15s var(--ease)}
+.lit .hero h1 .ln:nth-child(1)>span{transition-delay:.45s}
+.lit .hero h1 .ln:nth-child(2)>span{transition-delay:.6s}
+.lit .hero .eyebrow{opacity:1;transform:none;transition:opacity .8s ease .25s,transform .8s var(--ease) .25s}
+.lit .hero .sub{opacity:1;transform:none;transition:opacity .9s ease 1s,transform .9s var(--ease) 1s}
+.lit .hero .acts{opacity:1;transform:none;transition:opacity .9s ease 1.2s,transform .9s var(--ease) 1.2s}
+.lit .facts{opacity:1;transform:none;transition:opacity 1s ease 1.4s,transform 1.1s var(--ease) 1.4s}
+.lit .top{opacity:1;transition:opacity .9s ease 1.5s,background .35s,box-shadow .35s,padding .35s}
+@media (prefers-reduced-motion:reduce){
+  .js .hero .photo,.js .hero h1 .ln>span,.js .hero .eyebrow,.js .hero .sub,.js .hero .acts,.js .facts,.js .top{opacity:1;transform:none;filter:none;transition:none}
+  .stay,.seg span{transition:none}
+  .form-card.sent .done,.done .seal svg{animation:none;stroke-dashoffset:0}
+}
+
+/* responsive */
+@media (max-width:1180px){
+  .nav{gap:22px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+  .fact:nth-child(3)::before{display:none}
+  .answers{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:1100px){
+  .menu-btn{display:grid}
+  .cta{display:none}
+  .nav{position:absolute;top:100%;left:var(--gut);right:var(--gut);margin:8px 0 0;flex-direction:column;gap:0;padding:12px 22px;border-radius:var(--r);
+    background:rgba(31,36,20,.98);box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .3s var(--ease),visibility .25s}
+  .top.open .nav{opacity:1;visibility:visible;transform:none}
+  .nav a{padding:14px 0;border-bottom:1px solid rgba(252,248,241,.08)}
+  .nav a::after{display:none}
+  .nav .m-only{display:block;color:var(--gold)}
+  .nav a:last-child{border-bottom:0}
+}
+@media (max-width:1180px){
+  .talk{grid-template-columns:minmax(0,1fr)}
+  .hosts{position:static;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+  .hosts .ph{aspect-ratio:auto;min-height:100%}
+}
+@media (max-width:960px){
+  .qa{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .hero{padding:0 0 150px;min-height:0;display:block;border-radius:0 0 50% 50% / 0 0 40px 40px}
+  .hero .pic{position:relative;width:100%;height:min(78vw,440px);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+  .hero .shade{background:linear-gradient(180deg,rgba(31,36,20,.6) 0%,rgba(31,36,20,0) 18%)}
+  .hero-copy{margin-top:-70px;position:relative}
+  .facts-wrap{margin-top:-110px}
+  footer .row2{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .facts{grid-template-columns:minmax(0,1fr);padding:8px 10px}
+  .fact{padding:14px 10px}
+  .fact+.fact::before{display:block;left:10px;right:10px;top:0;bottom:auto;width:auto;height:1px}
+  .row,.row.three{grid-template-columns:minmax(0,1fr)}
+  .seg{border-radius:var(--r)}
+  .seg label{flex:1 1 100%}
+  .hosts{display:block}
+  .hosts .ph{aspect-ratio:4/3}
+  .qa{grid-template-columns:minmax(0,1fr)}
+  .map .card{left:14px;right:14px;bottom:14px;max-width:none}
+  .brand small{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M3 10h18"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Chalet Social home"><img src="../images/logo.png" alt=""><span><b>Chalet Social</b><small>Schuss Mountain, Michigan</small></span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about-2/">About</a>
+      <a href="/accommodations-2/">Accommodations</a>
+      <a href="/amenities/">Amenities</a>
+      <a href="/experiences/">Experiences</a>
+      <a href="/contact/" aria-current="page">Contact</a>
+      <a class="m-only" href="/glow-weekend/">Hugo Glow Weekend</a>
+      <a class="m-only" href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Book your stay</a>
+    </nav>
+    <div class="cta">
+      <a class="btn btn-ghost" href="/glow-weekend/">Hugo Glow Weekend</a>
+      <a class="btn btn-gold" href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Book your stay</a>
+    </div>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="pic"><img class="photo" src="../images/front-lit.jpg" alt="The log cabin lit up at dusk among tall pines, with the fire pit in front"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Contact</p>
+        <h1 id="hero-title"><span class="ln"><span>Let's plan</span></span><span class="ln"><span><em>your stay</em></span></span></h1>
+        <p class="sub">Questions about dates, big groups or the Hugo Glow Weekend? Send a message, call or text, and Jenna and Ryan will help you plan.</p>
+        <div class="acts">
+          <a class="btn btn-gold" href="#message">Send a message <svg><use href="#i-arrow"/></svg></a>
+          <a class="tour" href="tel:+15865573377"><i><svg><use href="#i-phone"/></svg></i>Call (586) 557-3377</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Every way to reach us -->
+  <div class="wrap facts-wrap">
+    <div class="facts" role="list" aria-label="Ways to reach us">
+      <a class="fact" role="listitem" href="tel:+15865573377"><span class="ic" aria-hidden="true"><svg><use href="#i-phone"/></svg></span><div><b>Call or text</b><span>(586) 557-3377</span></div></a>
+      <a class="fact" role="listitem" href="mailto:jenna@chaletsocial.com"><span class="ic" aria-hidden="true"><svg><use href="#i-mail"/></svg></span><div><b>Email</b><span>jenna@chaletsocial.com</span></div></a>
+      <a class="fact" role="listitem" href="https://www.google.com/maps/dir/?api=1&amp;destination=2095+North+Schuss+Mountain+Drive,+Bellaire,+MI+49615" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg><use href="#i-pin"/></svg></span><div><b>Find us</b><span>2095 North Schuss Mountain Drive, Bellaire, MI 49615</span></div></a>
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-cal"/></svg></span><div><b>Book online</b><span><a href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Airbnb</a> or <a href="https://www.vrbo.com/305289ha" target="_blank" rel="noopener">Vrbo</a></span></div></div>
+    </div>
+  </div>
+
+  <!-- Message + hosts -->
+  <section class="sec" id="message" aria-labelledby="msg-title">
+    <div class="wrap talk">
+      <div class="form-card" id="formCard">
+        <form id="msgForm" novalidate>
+          <p class="eyebrow">Send us a message</p>
+          <h2 id="msg-title">How can we <em>help?</em></h2>
+          <p class="lede">Tell us a little about your trip. The more we know about your dates and group, the faster we can help.</p>
+
+          <fieldset>
+            <legend class="lbl">What's it about?</legend>
+            <div class="seg">
+              <label><input type="radio" name="topic" value="stay" checked><span><svg aria-hidden="true"><use href="#i-home"/></svg>Booking a stay</span></label>
+              <label><input type="radio" name="topic" value="glow"><span><svg aria-hidden="true"><use href="#i-sparkles"/></svg>Hugo Glow Weekend</span></label>
+              <label><input type="radio" name="topic" value="other"><span><svg aria-hidden="true"><use href="#i-chat"/></svg>Something else</span></label>
+            </div>
+          </fieldset>
+
+          <div class="row">
+            <div class="field"><label class="lbl" for="fName">Your name</label><input id="fName" name="name" autocomplete="name" maxlength="100" required><p class="err" id="eName">Enter your name so we know who to reply to.</p></div>
+            <div class="field"><label class="lbl" for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email" maxlength="254" required><p class="err" id="eEmail">Enter an email address like name@example.com.</p></div>
+          </div>
+
+          <div class="stay" id="stayFields">
+            <div>
+              <div class="row three">
+                <div class="field"><label class="lbl" for="fIn">Check-in <small>optional</small></label><input id="fIn" name="checkin" type="date"></div>
+                <div class="field"><label class="lbl" for="fOut">Check-out <small>optional</small></label><input id="fOut" name="checkout" type="date"><p class="err" id="eOut">Check-out needs to be after check-in.</p></div>
+                <div class="field"><label class="lbl" for="fGuests">Guests</label><input id="fGuests" name="guests" type="number" min="1" max="40" inputmode="numeric" placeholder="8"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row" style="grid-template-columns:minmax(0,1fr)">
+            <div class="field"><label class="lbl" for="fPhone">Phone <small>optional, if you'd like a call or text back</small></label><input id="fPhone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+          </div>
+
+          <div class="row" style="grid-template-columns:minmax(0,1fr)">
+            <div class="field"><label class="lbl" for="fMsg">Message</label><textarea id="fMsg" name="message" maxlength="1500" required placeholder="We're a group of 10 looking at a ski weekend in February..."></textarea><p class="err" id="eMsg">Write a short message so we know how to help.</p></div>
+          </div>
+
+          <div class="send">
+            <button class="btn btn-gold" type="submit">Write my email <svg><use href="#i-arrow"/></svg></button>
+            <p id="sendNote">This opens your email app with everything filled in, ready to send to <b id="toName">Jenna</b>.</p>
+          </div>
+        </form>
+
+        <div class="done" id="done" role="status" aria-live="polite" tabindex="-1">
+          <div class="seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <p class="eyebrow" style="justify-content:center">Message ready</p>
+          <h2>Press send in your <em>email app</em></h2>
+          <p class="lede" id="doneText">Your message to Jenna is filled in and waiting. Once you send it, we'll reply as soon as we can.</p>
+          <div class="acts">
+            <button class="btn btn-line" type="button" id="copyBtn"><svg aria-hidden="true"><use href="#i-copy"/></svg>Copy my message</button>
+            <button class="btn btn-gold" type="button" id="againBtn">Write another message</button>
+          </div>
+          <p class="note" id="copyNote">Email app didn't open? Copy your message and send it to <a id="doneMail" href="mailto:jenna@chaletsocial.com">jenna@chaletsocial.com</a>.</p>
+        </div>
+      </div>
+
+      <aside class="hosts on-dark" aria-labelledby="hosts-title">
+        <div class="ph"><img src="../images/hosts-hd.jpg" alt="Jenna and Ryan in ski gear at an outdoor drinks stand in the snow, the cabin behind them" loading="lazy"></div>
+        <div class="txt">
+          <h3 id="hosts-title">Hosted by Jenna and Ryan</h3>
+          <blockquote>"Our cabin is more than a place to stay. It's where we've made memories with family and friends, and we can't wait to share it with you."</blockquote>
+          <ul class="lines">
+            <li><span class="ic" aria-hidden="true"><svg><use href="#i-phone"/></svg></span><div><small>Call or text</small><a href="tel:+15865573377">(586) 557-3377</a></div></li>
+            <li><span class="ic" aria-hidden="true"><svg><use href="#i-mail"/></svg></span><div><small>Stays and general questions</small><a href="mailto:jenna@chaletsocial.com">jenna@chaletsocial.com</a></div></li>
+            <li><span class="ic" aria-hidden="true"><svg><use href="#i-sparkles"/></svg></span><div><small>Hugo Glow Weekend</small><a href="mailto:ryanjangott@gmail.com?subject=Hugo%20Glow%20Weekend">ryanjangott@gmail.com</a></div></li>
+          </ul>
+          <div class="social">
+            <a href="https://www.instagram.com/chalet_social/" target="_blank" rel="noopener" aria-label="Chalet Social on Instagram"><svg><use href="#i-ig"/></svg></a>
+            <a href="https://www.facebook.com/chaletsocial/" target="_blank" rel="noopener" aria-label="Chalet Social on Facebook"><svg><use href="#i-fb"/></svg></a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Quick answers -->
+  <section class="sec" id="answers" aria-labelledby="qa-title">
+    <div class="wrap">
+      <div class="answers">
+        <div>
+          <p class="eyebrow">Before you ask</p>
+          <h2 id="qa-title">Quick <em>answers</em></h2>
+          <a class="btn btn-line more" href="/amenities/">See all amenities <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <ul class="qa">
+          <li><span class="ic" aria-hidden="true"><svg><use href="#i-clock"/></svg></span><div><b>Check-in 3 PM</b><span>Check-out is before 11 AM.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg><use href="#i-users"/></svg></span><div><b>Sleeps 16+</b><span>Five bedrooms for families and big groups.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg><use href="#i-paw"/></svg></span><div><b>Pets allowed</b><span>Bring the whole family along.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg><use href="#i-key"/></svg></span><div><b>Self check-in</b><span>Let yourself in with the keypad.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="sec" id="find-us" aria-labelledby="map-title">
+    <div class="wrap">
+      <h2 class="sr" id="map-title">Find us</h2>
+      <div class="map">
+        <iframe title="Map showing Chalet Social at 2095 North Schuss Mountain Drive, Bellaire, Michigan" src="https://maps.google.com/maps?q=2095%20North%20Schuss%20Mountain%20Drive%2C%20Bellaire%2C%20MI%2049615&amp;t=m&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="card">
+          <span class="ic" aria-hidden="true"><svg><use href="#i-pin"/></svg></span>
+          <div><b>Chalet Social, on Schuss Mountain</b><span>2095 North Schuss Mountain Drive, Bellaire, MI 49615</span></div>
+          <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=2095+North+Schuss+Mountain+Drive,+Bellaire,+MI+49615" target="_blank" rel="noopener">Get directions <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="row1">
+      <a class="brand" href="/"><img src="../images/logo.png" alt=""><span><b>Chalet Social</b><small>Schuss Mountain, Michigan</small></span></a>
+      <div class="social">
+        <a href="https://www.instagram.com/chalet_social/" target="_blank" rel="noopener" aria-label="Chalet Social on Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/chaletsocial/" target="_blank" rel="noopener" aria-label="Chalet Social on Facebook"><svg><use href="#i-fb"/></svg></a>
+      </div>
+    </div>
+    <div class="row2">
+      <div><h4>Book</h4><ul><li><a href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Book on Airbnb</a></li><li><a href="https://www.vrbo.com/305289ha" target="_blank" rel="noopener">Book on Vrbo</a></li><li><a href="mailto:jenna@chaletsocial.com?subject=Chalet%20Social%20booking%20inquiry">Book directly with us</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+15865573377">(586) 557-3377</a></li><li><a href="mailto:jenna@chaletsocial.com">jenna@chaletsocial.com</a></li></ul></div>
+      <div><h4>Find us</h4><ul><li>2095 North Schuss Mountain Drive<br>Bellaire, MI 49615</li><li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=2095+North+Schuss+Mountain+Drive,+Bellaire,+MI+49615" target="_blank" rel="noopener">Get directions</a></li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Chalet Social. All rights reserved.</span><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+  /* page load */
+  const photo = $('.hero .photo'); let started = false;
+  const go = () => { if (started) return; started = true; requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('lit'))); };
+  if (reduce) root.classList.add('lit');
+  else if (photo.complete) go(); else { photo.addEventListener('load', go, {once:true}); setTimeout(go, 2000); }
+
+  /* header + mobile menu */
+  const top = $('#top'), menu = top.querySelector('.menu-btn');
+  const onHeader = () => top.classList.toggle('solid', scrollY > 40 || top.classList.contains('open'));
+  menu.addEventListener('click', () => {
+    const open = top.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open); menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); onHeader();
+  });
+  $$('#nav a').forEach(a => a.addEventListener('click', () => { top.classList.remove('open'); menu.setAttribute('aria-expanded', false); onHeader(); }));
+  addEventListener('scroll', onHeader, {passive:true}); onHeader();
+
+  /* message form: builds an email in the visitor's own email app */
+  const TO = {
+    stay:  {name:'Jenna', mail:'jenna@chaletsocial.com', subject:'Booking inquiry'},
+    glow:  {name:'Ryan',  mail:'ryanjangott@gmail.com',  subject:'Hugo Glow Weekend question'},
+    other: {name:'Jenna', mail:'jenna@chaletsocial.com', subject:'Question from the website'}
+  };
+  const form = $('#msgForm'), card = $('#formCard'), stay = $('#stayFields');
+  const f = id => $('#' + id);
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  f('fIn').min = f('fOut').min = today.toISOString().slice(0, 10);
+  f('fIn').addEventListener('change', () => {
+    if (!f('fIn').value) return;
+    const d = new Date(f('fIn').value); d.setDate(d.getDate() + 1);
+    f('fOut').min = d.toISOString().slice(0, 10);
+  });
+  const topic = () => form.querySelector('input[name=topic]:checked').value;
+  const onTopic = () => {
+    const t = topic(), isStay = t === 'stay';
+    stay.classList.toggle('off', !isStay);
+    stay.inert = !isStay;
+    f('toName').textContent = TO[t].name;
+    f('fMsg').placeholder = t === 'glow' ? 'How many passes are you thinking about, and any questions about the weekend...' :
+                           t === 'stay' ? "We're a group of 10 looking at a ski weekend in February..." : 'Ask us anything...';
+  };
+  $$('input[name=topic]').forEach(r => r.addEventListener('change', onTopic)); onTopic();
+
+  const rules = [
+    ['fName', 'eName', el => el.value.trim().length > 0],
+    ['fEmail', 'eEmail', el => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim())],
+    ['fMsg', 'eMsg', el => el.value.trim().length > 0],
+    ['fOut', 'eOut', el => topic() !== 'stay' || !el.value || !f('fIn').value || el.value > f('fIn').value]
+  ];
+  const check = ([id, err, ok]) => {
+    const el = f(id), good = ok(el), wrap = el.closest('.field');
+    wrap.classList.toggle('bad', !good);
+    good ? el.removeAttribute('aria-invalid') : el.setAttribute('aria-invalid', 'true');
+    good ? el.removeAttribute('aria-describedby') : el.setAttribute('aria-describedby', err);
+    return good;
+  };
+  rules.forEach(r => f(r[0]).addEventListener('input', () => { if (f(r[0]).closest('.field').classList.contains('bad')) check(r); }));
+
+  const nice = v => v ? new Date(v + 'T12:00').toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric', year:'numeric'}) : '';
+  let lastBody = '';
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = rules.filter(r => !check(r));
+    if (bad.length) { f(bad[0][0]).focus(); return; }
+    const t = topic(), to = TO[t];
+    const lines = [f('fMsg').value.trim(), '', '---', 'Name: ' + f('fName').value.trim(), 'Email: ' + f('fEmail').value.trim()];
+    if (f('fPhone').value.trim()) lines.push('Phone: ' + f('fPhone').value.trim());
+    let subject = to.subject;
+    if (t === 'stay') {
+      if (f('fIn').value) lines.push('Check-in: ' + nice(f('fIn').value));
+      if (f('fOut').value) lines.push('Check-out: ' + nice(f('fOut').value));
+      if (f('fGuests').value) lines.push('Guests: ' + f('fGuests').value);
+      if (f('fIn').value) subject += ': ' + nice(f('fIn').value).replace(/^\w+, /, '');
+      if (f('fGuests').value) subject += (f('fIn').value ? ', ' : ': ') + f('fGuests').value + ' guests';
+    }
+    lastBody = lines.join('\n');
+    const href = `mailto:${to.mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lastBody)}`;
+    f('doneText').textContent = `Your message to ${to.name} is filled in and waiting. Once you send it, we'll reply as soon as we can.`;
+    f('doneMail').href = 'mailto:' + to.mail; f('doneMail').textContent = to.mail;
+    f('copyNote').firstChild.textContent = "Email app didn't open? Copy your message and send it to ";
+    card.classList.add('sent');
+    f('done').focus({preventScroll:true});
+    card.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+    window.location.href = href;
+  });
+  f('copyBtn').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(lastBody); f('copyNote').firstChild.textContent = 'Copied. Paste it into an email to '; }
+    catch { f('copyNote').firstChild.textContent = "Couldn't copy automatically. Send your message to "; }
+  });
+  f('againBtn').addEventListener('click', () => { form.reset(); onTopic(); card.classList.remove('sent'); f('fName').focus(); });
+})();
+</script>
+</body>
+</html>

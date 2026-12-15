@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accommodations | Chalet Social, a five-bedroom log cabin on Schuss Mountain</title>
+<meta name="description" content="Tour Chalet Social: five bedrooms for 16+ guests, a vaulted great room, kitchen and game room, a string-lit deck, hot tub and fire pit on Schuss Mountain in Bellaire, Michigan.">
+<link rel="icon" href="../images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../images/acc/great-5.jpg">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --night:#1f2414; --forest:#2f3522; --olive:#4a5230; --moss:#616a45;
+  --gold:#e0bd86; --glow:#b8864b; --gold-ink:#9a6c33; --wood:#a07a45;
+  --cream:#fcf8f1; --linen:#f1e8d8; --mist:#e4e0d2; --ink:#2b2a24; --muted:#5a5548;
+  --font:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+  --max:1240px; --gut:clamp(20px,5vw,64px);
+  --r-lg:28px; --r:20px; --r-sm:14px;
+  --shadow:0 24px 60px -28px rgba(31,36,20,.45);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 15.5px/1.7 var(--font);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:12px;z-index:100;background:var(--gold);color:var(--night);padding:10px 16px;border-radius:999px;font-weight:600}
+.skip:focus{left:12px}
+.wrap{width:100%;max-width:calc(var(--max) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+section[id]{scroll-margin-top:90px}
+
+/* type */
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 12px/1.3 var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:16px}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:currentColor;flex:none}
+.on-dark .eyebrow,.hero .eyebrow{color:var(--gold)}
+h2{font:700 clamp(28px,3vw,42px)/1.15 var(--font);letter-spacing:-.02em;color:var(--night)}
+h2 em,h1 em{font-style:normal;color:var(--gold-ink)}
+.on-dark h2{color:var(--cream)} .on-dark h2 em,.hero h1 em{color:var(--gold)}
+.lede{color:var(--muted);max-width:56ch}
+.on-dark .lede{color:var(--mist)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:1.5px solid transparent;
+  font:600 14px/1 var(--font);text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn svg{width:16px;height:16px;flex:none;transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-gold{background:linear-gradient(135deg,#efd6a8,#d6a965);color:var(--night);box-shadow:0 10px 28px -12px rgba(214,169,101,.9)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(214,169,101,1)}
+.btn-line{border-color:var(--wood);color:var(--night);background:transparent}
+.btn-line:hover{background:var(--night);border-color:var(--night);color:var(--cream)}
+.btn-ghost{border-color:rgba(252,248,241,.35);color:var(--cream);background:transparent}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;color:var(--cream);transition:background .35s,box-shadow .35s,padding .35s;padding:18px 0}
+.top.solid{background:rgba(31,36,20,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px -18px rgba(0,0,0,.6);padding:10px 0}
+.top .wrap{display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand img{width:46px;height:46px;border-radius:10px;background:var(--cream);padding:3px;object-fit:contain}
+.brand b{display:block;font:700 18px/1.1 var(--font);letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font:500 11px/1.3 var(--font);letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.nav{display:flex;gap:30px;margin:0 auto}
+.nav a{font:500 14px/1 var(--font);text-decoration:none;padding:10px 0;position:relative;opacity:.9;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transition:transform .3s var(--ease)}
+.nav a:hover,.nav a[aria-current]{opacity:1}
+.nav a:hover::after,.nav a[aria-current]::after{transform:scaleX(1)}
+.cta{display:flex;gap:10px;flex:none}
+.top .btn{min-height:44px;padding:0 20px;font-size:13px}
+.menu-btn{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(252,248,241,.35);background:transparent;color:var(--cream);cursor:pointer;place-items:center}
+.menu-btn i,.menu-btn i::before,.menu-btn i::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:transform .3s,background .2s}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0}
+.menu-btn i::before{top:-6px} .menu-btn i::after{top:6px}
+.menu-btn[aria-expanded=true] i{background:transparent}
+.menu-btn[aria-expanded=true] i::before{transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded=true] i::after{transform:translateY(-6px) rotate(-45deg)}
+.nav .m-only{display:none}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--night);color:var(--cream);
+  min-height:min(840px,calc(100svh - 60px));padding:150px 0 150px;display:flex;align-items:center;border-radius:0 0 50% 50% / 0 0 72px 72px}
+.hero .pic{position:absolute;top:0;bottom:0;right:0;width:66%;z-index:-2;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero .shade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  linear-gradient(90deg,rgba(31,36,20,.97) 0%,rgba(31,36,20,.78) 34%,rgba(31,36,20,0) 64%),
+  linear-gradient(180deg,rgba(31,36,20,.65) 0%,rgba(31,36,20,0) 24%),
+  linear-gradient(0deg,rgba(31,36,20,.5) 0%,rgba(31,36,20,0) 30%)}
+.hero-copy{max-width:640px}
+.hero h1{font:800 clamp(42px,5.6vw,80px)/1.03 var(--font);letter-spacing:-.035em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block}
+.hero .sub{margin-top:24px;font-size:17px;line-height:1.65;color:var(--mist);max-width:46ch}
+.hero .acts{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.tour{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font:600 14px/1 var(--font);color:var(--cream)}
+.tour i{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);transition:background .25s,color .25s}
+.tour i svg{width:16px;height:16px}
+.tour:hover i{background:var(--gold);color:var(--night)}
+
+/* facts bar */
+.facts-wrap{position:relative;z-index:5;margin-top:-86px}
+.facts{background:linear-gradient(180deg,#2a3119,#1c2112);color:var(--cream);border-radius:var(--r-lg);box-shadow:0 30px 70px -30px rgba(20,24,12,.75);
+  border:1px solid rgba(224,189,134,.16);padding:26px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{display:flex;align-items:center;gap:16px;padding:4px 24px;min-width:0;position:relative}
+.fact+.fact::before{content:"";position:absolute;left:0;top:8%;bottom:8%;width:1px;background:rgba(252,248,241,.14)}
+.ic{width:50px;height:50px;flex:none;border-radius:50%;background:rgba(224,189,134,.12);color:var(--gold);display:grid;place-items:center}
+.ic svg{width:23px;height:23px}
+.fact b{display:block;font:700 16px/1.3 var(--font)}
+.fact div>span{display:block;font:500 12.5px/1.4 var(--font);color:#c9c4b3;margin-top:2px}
+
+/* sections */
+.sec{padding:clamp(80px,9vw,120px) 0 0}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;margin-bottom:36px}
+
+/* zoomable photo tiles */
+.zoom{position:relative;display:block;width:100%;height:100%;padding:0;border:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:#2a2a22;box-shadow:var(--shadow)}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.zoom:hover img{transform:scale(1.045)}
+.zoom .lab{position:absolute;left:14px;bottom:14px;background:rgba(31,36,20,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--cream);font:600 12.5px/1 var(--font);padding:9px 14px;border-radius:999px}
+.zoom .plus{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:rgba(252,248,241,.9);color:var(--night);display:grid;place-items:center;opacity:0;transform:scale(.8);transition:opacity .25s,transform .3s var(--ease)}
+.zoom .plus svg{width:16px;height:16px}
+.zoom:hover .plus,.zoom:focus-visible .plus{opacity:1;transform:none}
+
+/* great room bento */
+.bento{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,clamp(180px,19vw,260px));gap:16px}
+.bento>li:first-child{grid-row:1/3}
+
+/* bedrooms tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tab{border:1.5px solid #e2d9c6;background:transparent;color:var(--night);font:600 14px/1 var(--font);padding:14px 22px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.tab:hover{border-color:var(--wood)}
+.tab[aria-selected=true]{background:var(--night);border-color:var(--night);color:var(--cream)}
+.room-panel{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,3vw,40px);align-items:stretch}
+.room-panel[hidden]{display:none}
+.room-panel.show{animation:panelIn .6s var(--ease)}
+@keyframes panelIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.room-panel .main{aspect-ratio:3/2;border-radius:var(--r-lg)}
+.room-panel .main img{transition:opacity .35s ease,transform 1s var(--ease)}
+.room-panel .main img.swap{opacity:0}
+.room-card{background:var(--night);color:var(--cream);border-radius:var(--r-lg);padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow)}
+.room-card .num{font:700 12px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.room-card h3{font:800 clamp(26px,2.4vw,34px)/1.1 var(--font);letter-spacing:-.02em}
+.room-card p{color:var(--mist);font-size:14.5px}
+.ticks{margin-top:4px;padding-top:16px;border-top:1px solid rgba(252,248,241,.12);display:flex;flex-direction:column;gap:10px}
+.ticks li{display:flex;gap:10px;font:500 13.5px/1.45 var(--font);color:var(--mist)}
+.ticks svg{width:16px;height:16px;flex:none;color:var(--gold);margin-top:2px}
+.thumbs{display:flex;gap:10px;margin-top:auto;padding-top:10px}
+.thumb{width:76px;height:56px;padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;background:none;opacity:.6;transition:opacity .25s,border-color .25s}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb[aria-pressed=true]{opacity:1;border-color:var(--gold)}
+.mwrap{position:relative;min-width:0;aspect-ratio:3/2}
+.mwrap .main{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}
+.pn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(252,248,241,.92);color:var(--night);
+  display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px -8px rgba(0,0,0,.5);transition:background .2s,color .2s,transform .25s var(--ease)}
+.pn svg{width:20px;height:20px}
+.pn:hover{background:var(--gold)}
+.pn:active{transform:translateY(-50%) scale(.94)}
+.pn.prev{left:16px} .pn.next{right:16px}
+.mwrap .count{position:absolute;left:16px;bottom:16px;background:rgba(31,36,20,.82);color:var(--cream);font:600 12.5px/1 var(--font);padding:9px 14px;border-radius:999px;pointer-events:none}
+.thumb:hover{opacity:1}
+
+/* kitchen filter grid */
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid3>li{aspect-ratio:3/2;transition:opacity .4s ease,transform .5s var(--ease)}
+.grid3>li.out{display:none}
+.grid3>li.in{animation:panelIn .5s var(--ease) both}
+
+/* bathrooms */
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.grid4>li{aspect-ratio:4/5}
+
+/* outdoors (dark) */
+.outdoors{background:var(--night);color:var(--cream);border-radius:var(--r-lg);padding:clamp(32px,4.5vw,60px);box-shadow:var(--shadow)}
+.outdoors .grid4>li{aspect-ratio:auto;display:flex;flex-direction:column;gap:14px}
+.outdoors .zoom{aspect-ratio:4/5;height:auto;box-shadow:none}
+.outdoors h3{font:700 17px/1.3 var(--font)}
+.outdoors li p{font-size:13.5px;color:#c9c4b3;margin-top:4px}
+
+/* things to know */
+.know{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.know>div{background:#fff;border:1px solid #efe8da;border-radius:var(--r);padding:30px 28px;box-shadow:0 18px 44px -30px rgba(31,36,20,.4)}
+.know .ic{background:var(--linen);color:var(--gold-ink);margin-bottom:18px}
+.know h3{font:700 17px/1.3 var(--font);color:var(--night);margin-bottom:12px}
+.know p{font-size:14px;color:var(--muted)}
+.know p a{color:var(--gold-ink);font-weight:600}
+.know .ticks{border-color:#ece4d4;padding-top:0;border-top:0;margin-top:0}
+.know .ticks li{color:var(--ink);font-size:14px}
+.know .ticks svg{color:var(--gold-ink)}
+
+/* book */
+.book{position:relative;overflow:hidden;isolation:isolate;background:var(--night);color:var(--cream);border-radius:var(--r-lg);padding:clamp(32px,4.5vw,60px);box-shadow:var(--shadow)}
+.book>img{position:absolute;right:0;top:0;height:100%;width:50%;object-fit:cover;z-index:-1;opacity:.28;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.way{background:rgba(252,248,241,.06);border:1px solid rgba(252,248,241,.12);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:10px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.way b{font:700 18px/1.2 var(--font)}
+.way p{font-size:14px;color:var(--mist)}
+.way .btn{margin-top:auto;align-self:flex-start}
+.way p+.btn{margin-top:14px}
+
+/* lightbox */
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0;color:var(--cream)}
+.lb::backdrop{background:rgba(16,19,10,.92);backdrop-filter:blur(4px)}
+.lb[open]{display:grid;place-items:center}
+.lb figure{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:min(1200px,92vw)}
+.lb img{max-width:100%;max-height:78vh;border-radius:var(--r);box-shadow:0 30px 80px -20px rgba(0,0,0,.7);animation:lbIn .45s var(--ease)}
+@keyframes lbIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.lb figcaption{font:500 14px/1.5 var(--font);color:var(--mist);text-align:center;max-width:70ch}
+.lb figcaption b{color:var(--gold);font-weight:700;margin-right:8px}
+.lb .ctl{position:fixed;width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(252,248,241,.35);background:rgba(31,36,20,.6);color:var(--cream);display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.lb .ctl:hover{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.lb .ctl svg{width:20px;height:20px}
+.lb .close{top:22px;right:22px}
+.lb .prev{left:22px;top:50%;transform:translateY(-50%)}
+.lb .next{right:22px;top:50%;transform:translateY(-50%)}
+
+/* footer */
+footer{margin-top:clamp(80px,9vw,120px);background:var(--night);color:var(--mist);padding:56px 0 28px}
+footer .row1{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid rgba(252,248,241,.1)}
+footer .brand{color:var(--cream)}
+.social{display:flex;gap:10px}
+.social a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(252,248,241,.25);display:grid;place-items:center;color:var(--cream);transition:background .2s,color .2s,border-color .2s}
+.social a:hover{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.social svg{width:18px;height:18px}
+footer .row2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:36px 0}
+footer h4{font:700 13px/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+footer .row2 li{font-size:14px;line-height:1.5;margin-bottom:10px}
+footer .row2 a{text-decoration:none}
+footer .row2 a:hover{color:var(--gold)}
+footer .legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:1px solid rgba(252,248,241,.1);font-size:13px;color:#a9a493}
+footer .legal a{text-decoration:none} footer .legal a:hover{color:var(--gold)}
+
+/* motion: page-load */
+.js .hero .photo{transform:scale(1.1);filter:brightness(.7)}
+.js .hero .eyebrow,.js .hero .sub,.js .hero .acts,.js .facts{opacity:0;transform:translateY(16px)}
+.js .hero h1 .ln>span{transform:translateY(108%)}
+.js .top{opacity:0}
+.lit .hero .photo{transform:none;filter:none;transition:transform 6s cubic-bezier(.2,.6,.2,1),filter 2.2s ease}
+.lit .hero h1 .ln>span{transform:none;transition:transform 1.15s var(--ease)}
+.lit .hero h1 .ln:nth-child(1)>span{transition-delay:.45s}
+.lit .hero h1 .ln:nth-child(2)>span{transition-delay:.6s}
+.lit .hero .eyebrow{opacity:1;transform:none;transition:opacity .8s ease .25s,transform .8s var(--ease) .25s}
+.lit .hero .sub{opacity:1;transform:none;transition:opacity .9s ease 1s,transform .9s var(--ease) 1s}
+.lit .hero .acts{opacity:1;transform:none;transition:opacity .9s ease 1.2s,transform .9s var(--ease) 1.2s}
+.lit .facts{opacity:1;transform:none;transition:opacity 1s ease 1.4s,transform 1.1s var(--ease) 1.4s}
+.lit .top{opacity:1;transition:opacity .9s ease 1.5s,background .35s,box-shadow .35s,padding .35s}
+@media (prefers-reduced-motion:reduce){
+  .js .hero .photo,.js .hero h1 .ln>span,.js .hero .eyebrow,.js .hero .sub,.js .hero .acts,.js .facts,.js .top{opacity:1;transform:none;filter:none;transition:none}
+  .room-panel.show,.grid3>li.in,.lb img{animation:none}
+  .zoom img,.room-panel .main img{transition:none}
+}
+
+/* responsive */
+@media (max-width:1180px){
+  .nav{gap:22px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
+  .fact:nth-child(3){padding-left:24px} .fact:nth-child(3)::before{display:none}
+  .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1100px){
+  .menu-btn{display:grid}
+  .cta{display:none}
+  .nav{position:absolute;top:100%;left:var(--gut);right:var(--gut);margin:8px 0 0;flex-direction:column;gap:0;padding:12px 22px;border-radius:var(--r);
+    background:rgba(31,36,20,.98);box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .3s var(--ease),visibility .25s}
+  .top.open .nav{opacity:1;visibility:visible;transform:none}
+  .nav a{padding:14px 0;border-bottom:1px solid rgba(252,248,241,.08)}
+  .nav a::after{display:none}
+  .nav .m-only{display:block;color:var(--gold)}
+  .nav a:last-child{border-bottom:0}
+  .room-panel{grid-template-columns:minmax(0,1fr)}
+  .know,.ways{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  .hero{padding:0 0 150px;min-height:0;display:block;border-radius:0 0 50% 50% / 0 0 40px 40px}
+  .hero .pic{position:relative;width:100%;height:min(78vw,460px);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+  .hero .shade{background:linear-gradient(180deg,rgba(31,36,20,.6) 0%,rgba(31,36,20,0) 18%)}
+  .hero-copy{margin-top:-70px;position:relative}
+  .facts-wrap{margin-top:-110px}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .bento>li{aspect-ratio:3/2}
+  .bento>li:first-child{grid-column:1/-1;grid-row:auto}
+  .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .book>img{width:100%;opacity:.15}
+  footer .row2{grid-template-columns:minmax(0,1fr)}
+  .lb .prev,.lb .next{top:auto;bottom:22px;transform:none}
+}
+@media (max-width:640px){
+  .facts{grid-template-columns:minmax(0,1fr);padding:10px 14px}
+  .fact{padding:16px 8px} .fact:nth-child(3){padding-left:8px}
+  .fact+.fact::before{display:block;left:8px;right:8px;top:0;bottom:auto;width:auto;height:1px}
+  .grid3{grid-template-columns:minmax(0,1fr)}
+  .grid4{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+  .outdoors .grid4{grid-template-columns:minmax(0,1fr)}
+  .tab{padding:12px 16px;font-size:13px}
+  .brand small{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Chalet Social home"><img src="../images/logo.png" alt=""><span><b>Chalet Social</b><small>Schuss Mountain, Michigan</small></span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about-2/">About</a>
+      <a href="/accommodations-2/" aria-current="page">Accommodations</a>
+      <a href="/amenities/">Amenities</a>
+      <a href="/experiences/">Experiences</a>
+      <a href="/contact/">Contact</a>
+      <a class="m-only" href="/glow-weekend/">Hugo Glow Weekend</a>
+      <a class="m-only" href="#book">Book your stay</a>
+    </nav>
+    <div class="cta">
+      <a class="btn btn-ghost" href="/glow-weekend/">Hugo Glow Weekend</a>
+      <a class="btn btn-gold" href="#book">Book your stay</a>
+    </div>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="pic"><img class="photo" src="../images/acc/great-5.jpg" alt="The great room at night with a wall of tall windows onto snowy woods, string lights and an antler chandelier"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Accommodations</p>
+        <h1 id="hero-title"><span class="ln"><span>Five bedrooms,</span></span><span class="ln"><span><em>one big cabin</em></span></span></h1>
+        <p class="sub">Log walls, a vaulted great room, a game room and a string-lit deck. The whole chalet is yours, with room for 16 guests and more.</p>
+        <div class="acts">
+          <a class="btn btn-gold" href="#book">Check availability <svg><use href="#i-arrow"/></svg></a>
+          <a class="tour" href="#bedrooms"><i><svg><use href="#i-down"/></svg></i>See the bedrooms</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facts -->
+  <div class="wrap facts-wrap">
+    <div class="facts" role="list" aria-label="The chalet at a glance">
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-users"/></svg></span><div><b>16+ guests</b><span>The whole cabin, just your group</span></div></div>
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-bed"/></svg></span><div><b>5 bedrooms</b><span>Including a loft and a bunk room</span></div></div>
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-in"/></svg></span><div><b>Check-in 3 PM</b><span>Arrive any time after 3:00 PM</span></div></div>
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-out"/></svg></span><div><b>Check-out 11 AM</b><span>Head out by 11:00 AM</span></div></div>
+    </div>
+  </div>
+
+  <!-- Great room -->
+  <section class="sec" id="great-room" aria-labelledby="great-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">The Chalet Social</p>
+          <h2 id="great-title">The great room, <em>where everyone ends up</em></h2>
+        </div>
+        <p class="lede">A vaulted log ceiling, a stone fireplace and a wall of windows onto the woods, with seats for the whole group.</p>
+      </div>
+      <ul class="bento">
+        <li><button class="zoom" type="button" data-group="great" data-cap="The great room"><img src="../images/acc/great-1.jpg" alt="The great room with sofas and leather chairs around a wooden coffee table, tall windows onto autumn trees" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li><button class="zoom" type="button" data-group="great" data-cap="The great room"><img src="../images/acc/great-2.jpg" alt="Sofa and armchairs facing the coffee table under the log balcony" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li><button class="zoom" type="button" data-group="great" data-cap="The great room"><img src="../images/acc/great-3.jpg" alt="Seating area under a vaulted log ceiling with large windows" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li><button class="zoom" type="button" data-group="great" data-cap="The great room"><img src="../images/acc/great-4.jpg" alt="Stone fireplace with a mounted TV and a deer mount, armchairs in front" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li><button class="zoom" type="button" data-group="great" data-cap="The great room"><img src="../images/acc/great-5.jpg" alt="The great room at night with string lights, an antler chandelier and the dining table" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Bedrooms -->
+  <section class="sec" id="bedrooms" aria-labelledby="beds-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Bedrooms</p>
+          <h2 id="beds-title">Five bedrooms, <em>each with its own feel</em></h2>
+        </div>
+        <p class="lede">Choose a room to see it.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Bedrooms">
+        <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">Bedroom 1</button>
+        <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Bedroom 2</button>
+        <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Bedroom 3</button>
+        <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Bedroom 4</button>
+        <button class="tab" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Bedroom 5</button>
+      </div>
+
+      <div class="room-panel" role="tabpanel" id="p1" aria-labelledby="t1">
+        <button class="zoom main" type="button" data-group="bed1" data-cap="Bedroom 1"><img src="../images/acc/bed1-1.jpg" alt="Bedroom 1 with a rustic bed, woven wall baskets and green walls" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button>
+        <div class="room-card">
+          <span class="num">Bedroom 1</span>
+          <h3>Room to settle in</h3>
+          <p>A rustic bed under the sloped ceiling, a sitting corner with two armchairs and a door out to the deck.</p>
+          <ul class="ticks"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Sitting corner with armchairs</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Door out to the deck</li></ul>
+          <div class="thumbs" role="group" aria-label="Bedroom 1 photos">
+            <button class="thumb" type="button" aria-pressed="true" data-src="../images/acc/bed1-1.jpg" data-alt="Bedroom 1 with a rustic bed, woven wall baskets and green walls"><img src="../images/acc/bed1-1.jpg" alt="Photo 1" loading="lazy"></button>
+            <button class="thumb" type="button" aria-pressed="false" data-src="../images/acc/bed1-2.jpg" data-alt="Bedroom 1 sitting corner with two armchairs and a door to the deck"><img src="../images/acc/bed1-2.jpg" alt="Photo 2" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <button class="zoom main" type="button" data-group="bed2" data-cap="Bedroom 2"><img src="../images/acc/bed2-1.jpg" alt="Bedroom 2 under a sloped log ceiling with a bed and a log bunk bed" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button>
+        <div class="room-card">
+          <span class="num">Bedroom 2</span>
+          <h3>The loft</h3>
+          <p>Up under the eaves with a bed and a log bunk bed, and a railing that looks over the great room.</p>
+          <ul class="ticks"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Bed plus a log bunk bed</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Overlooks the great room</li></ul>
+          <div class="thumbs" role="group" aria-label="Bedroom 2 photos">
+            <button class="thumb" type="button" aria-pressed="true" data-src="../images/acc/bed2-1.jpg" data-alt="Bedroom 2 under a sloped log ceiling with a bed and a log bunk bed"><img src="../images/acc/bed2-1.jpg" alt="Photo 1" loading="lazy"></button>
+            <button class="thumb" type="button" aria-pressed="false" data-src="../images/acc/bed2-2.jpg" data-alt="The loft with a bed, bunks and the log railing"><img src="../images/acc/bed2-2.jpg" alt="Photo 2" loading="lazy"></button>
+            <button class="thumb" type="button" aria-pressed="false" data-src="../images/acc/bed2-3.jpg" data-alt="Loft seating along the log railing above the great room"><img src="../images/acc/bed2-3.jpg" alt="Photo 3" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <button class="zoom main" type="button" data-group="bed3" data-cap="Bedroom 3"><img src="../images/acc/bed3-1.jpg" alt="Bedroom 3 with log walls, a bunk bed and a large bed" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button>
+        <div class="room-card">
+          <span class="num">Bedroom 3</span>
+          <h3>The bunk room</h3>
+          <p>Log walls, a bunk bed and a big bed, so a family or a few friends can share.</p>
+          <ul class="ticks"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Bunk bed and a large bed</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Log walls all round</li></ul>
+          <div class="thumbs" role="group" aria-label="Bedroom 3 photos">
+            <button class="thumb" type="button" aria-pressed="true" data-src="../images/acc/bed3-1.jpg" data-alt="Bedroom 3 with log walls, a bunk bed and a large bed"><img src="../images/acc/bed3-1.jpg" alt="Photo 1" loading="lazy"></button>
+            <button class="thumb" type="button" aria-pressed="false" data-src="../images/acc/bed3-2.jpg" data-alt="Bedroom 3 bunk bed beside the large bed"><img src="../images/acc/bed3-2.jpg" alt="Photo 2" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+        <button class="zoom main" type="button" data-group="bed4" data-cap="Bedroom 4"><img src="../images/acc/bed4-1.jpg" alt="Bedroom 4 with log walls, a quilted bed, a reading chair and candles" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button>
+        <div class="room-card">
+          <span class="num">Bedroom 4</span>
+          <h3>The quiet one</h3>
+          <p>Warm log walls, a quilted bed and a reading chair by candlelight. Made for sleeping in.</p>
+          <ul class="ticks"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Reading chair</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Log walls and soft lighting</li></ul>
+        </div>
+      </div>
+
+      <div class="room-panel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+        <button class="zoom main" type="button" data-group="bed5" data-cap="Bedroom 5"><img src="../images/acc/bed5-1.jpg" alt="Bedroom 5 with green walls, a log bed and a loveseat" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button>
+        <div class="room-card">
+          <span class="num">Bedroom 5</span>
+          <h3>The green room</h3>
+          <p>Forest-green walls, a log bed, a loveseat at its foot and a ceiling fan.</p>
+          <ul class="ticks"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Loveseat</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Ceiling fan</li></ul>
+          <div class="thumbs" role="group" aria-label="Bedroom 5 photos">
+            <button class="thumb" type="button" aria-pressed="true" data-src="../images/acc/bed5-1.jpg" data-alt="Bedroom 5 with green walls, a log bed and a loveseat"><img src="../images/acc/bed5-1.jpg" alt="Photo 1" loading="lazy"></button>
+            <button class="thumb" type="button" aria-pressed="false" data-src="../images/acc/bed5-2.jpg" data-alt="Bedroom 5 log bed with patterned bedding and a rocking chair"><img src="../images/acc/bed5-2.jpg" alt="Photo 2" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kitchen, dining, games -->
+  <section class="sec" id="kitchen" aria-labelledby="kitchen-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Kitchen and dining</p>
+          <h2 id="kitchen-title">Cook, eat <em>and play</em></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Show photos of">
+          <button class="tab" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="tab" type="button" data-filter="kitchen" aria-pressed="false">Kitchen</button>
+          <button class="tab" type="button" data-filter="dining" aria-pressed="false">Dining</button>
+          <button class="tab" type="button" data-filter="game" aria-pressed="false">Game room</button>
+        </div>
+      </div>
+      <ul class="grid3" id="kgrid">
+        <li data-cat="kitchen"><button class="zoom" type="button" data-group="kitchen" data-cap="Kitchen"><img src="../images/acc/kitchen-1.jpg" alt="Main kitchen with wood cabinets, a hutch and an island" loading="lazy"><span class="lab">Kitchen</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="kitchen"><button class="zoom" type="button" data-group="kitchen" data-cap="Kitchen"><img src="../images/acc/kitchen-2.jpg" alt="Kitchenette with a gas range, microwave and wood cabinets" loading="lazy"><span class="lab">Kitchen</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="kitchen"><button class="zoom" type="button" data-group="kitchen" data-cap="Kitchen"><img src="../images/acc/kitchen-3.jpg" alt="Wood-panelled kitchenette with a long farmhouse table and benches" loading="lazy"><span class="lab">Kitchen</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="dining"><button class="zoom" type="button" data-group="kitchen" data-cap="Dining"><img src="../images/acc/dining-1.jpg" alt="Dining table set with candles beside windows onto the woods" loading="lazy"><span class="lab">Dining</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="dining"><button class="zoom" type="button" data-group="kitchen" data-cap="Dining"><img src="../images/acc/dining-2.jpg" alt="Dining area open to the great room with tall windows" loading="lazy"><span class="lab">Dining</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="dining"><button class="zoom" type="button" data-group="kitchen" data-cap="Dining"><img src="../images/acc/dining-3.jpg" alt="Dining table under an iron chandelier with a log hutch" loading="lazy"><span class="lab">Dining</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="dining"><button class="zoom" type="button" data-group="kitchen" data-cap="Dining"><img src="../images/acc/dining-4.jpg" alt="Bar cabinet with glassware and bottles beside a doorway" loading="lazy"><span class="lab">Dining</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="game"><button class="zoom" type="button" data-group="kitchen" data-cap="Game room"><img src="../images/acc/kitchen-4.jpg" alt="Ping pong table in the game room beside the kitchenette" loading="lazy"><span class="lab">Game room</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li data-cat="game"><button class="zoom" type="button" data-group="kitchen" data-cap="Game room"><img src="../images/acc/kitchen-5.jpg" alt="Air hockey table in the game room" loading="lazy"><span class="lab">Game room</span><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Bathrooms -->
+  <section class="sec" id="bathrooms" aria-labelledby="bath-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Bathrooms</p>
+          <h2 id="bath-title">Soak, shower, <em>start again</em></h2>
+        </div>
+        <p class="lede">A jetted tub under the trees, a tiled walk-in shower and fresh towels in every bathroom.</p>
+      </div>
+      <ul class="grid4">
+        <li><button class="zoom" type="button" data-group="bath" data-cap="Bathrooms"><img src="../images/acc/bath-1.jpg" alt="Bathroom with a jetted tub under a window and a tiled walk-in shower" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li><button class="zoom" type="button" data-group="bath" data-cap="Bathrooms"><img src="../images/acc/bath-2.jpg" alt="Jetted tub with slate surround beside a double vanity" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li><button class="zoom" type="button" data-group="bath" data-cap="Bathrooms"><img src="../images/acc/bath-3.jpg" alt="Bathroom with rolled towels, a shower curtain and a granite vanity" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+        <li><button class="zoom" type="button" data-group="bath" data-cap="Bathrooms"><img src="../images/acc/bath-4.jpg" alt="Bathroom vanity with a mirror, shower and towels" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Outdoors -->
+  <section class="sec" id="outdoors" aria-labelledby="out-title">
+    <div class="wrap">
+      <div class="outdoors on-dark">
+        <div class="head">
+          <div>
+            <p class="eyebrow">Patio and backyard</p>
+            <h2 id="out-title">Outside, <em>under the string lights</em></h2>
+          </div>
+          <p class="lede">The deck, the hot tub and the fire pit are where most evenings end.</p>
+        </div>
+        <ul class="grid4">
+          <li><button class="zoom" type="button" data-group="out" data-cap="The deck"><img src="../images/am/bal-1.jpg" alt="Covered log deck with a stainless BBQ grill and prep table, green trees beyond" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div><h3>The deck</h3><p>The BBQ grill on the covered deck</p></div></li>
+          <li><button class="zoom" type="button" data-group="out" data-cap="The hot tub"><img src="../images/reel-hottub.jpg" alt="Covered hot tub on the deck beside a stone wall, string lights overhead" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div><h3>The hot tub</h3><p>Covered, private and open all year</p></div></li>
+          <li><button class="zoom" type="button" data-group="out" data-cap="The fire pit"><img src="../images/hero-dusk-hd.jpg" alt="Stone fire pit ringed by Adirondack chairs below the lit cabin at dusk" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div><h3>The fire pit</h3><p>Adirondack chairs and s'mores</p></div></li>
+          <li><button class="zoom" type="button" data-group="out" data-cap="The backyard"><img src="../images/am/yard-day.jpg" alt="Stone fire pit ringed by Adirondack chairs in the green backyard" loading="lazy"><span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div><h3>The backyard</h3><p>Open lawn and a stone fire circle</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Things to know -->
+  <section class="sec" id="know" aria-labelledby="know-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Before you book</p>
+          <h2 id="know-title">Things <em>to know</em></h2>
+        </div>
+      </div>
+      <div class="know">
+        <div>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-doc"/></svg></span>
+          <h3>Cancellation policy</h3>
+          <p>Review the host's full cancellation policy on our <a href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Airbnb listing</a> before you book.</p>
+        </div>
+        <div>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-home"/></svg></span>
+          <h3>House rules</h3>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Check-in after 3:00 PM</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Check-out before 11:00 AM</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pets allowed</li>
+          </ul>
+        </div>
+        <div>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-shield"/></svg></span>
+          <h3>Safety and property</h3>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Carbon monoxide alarm</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Smoke alarm</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Wildlife lives nearby, and you may see potentially dangerous animals</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book -->
+  <section class="sec" id="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="book on-dark">
+        <img src="../images/front-lit.jpg" alt="" loading="lazy">
+        <p class="eyebrow">Book here</p>
+        <h2 id="book-title">Book <em>your stay</em></h2>
+        <p class="lede" style="margin-top:14px">Same cabin and the same hosts, wherever you book.</p>
+        <div class="ways">
+          <div class="way"><b>Airbnb</b><p>Live availability, reviews and pricing on our Airbnb listing.</p><a class="btn btn-gold" href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Book on Airbnb <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="way"><b>Vrbo</b><p>Prefer Vrbo? The cabin is listed there too, with the same calendar.</p><a class="btn btn-gold" href="https://www.vrbo.com/305289ha" target="_blank" rel="noopener">Book on Vrbo <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="way"><b>Directly with us</b><p>Email your dates and group size, or call (586) 557-3377, and we'll reply personally.</p><a class="btn btn-ghost" href="mailto:jenna@chaletsocial.com?subject=Chalet%20Social%20booking%20inquiry">Email Jenna</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="row1">
+      <a class="brand" href="/"><img src="../images/logo.png" alt=""><span><b>Chalet Social</b><small>Schuss Mountain, Michigan</small></span></a>
+      <div class="social">
+        <a href="https://www.instagram.com/chalet_social/" target="_blank" rel="noopener" aria-label="Chalet Social on Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/chaletsocial/" target="_blank" rel="noopener" aria-label="Chalet Social on Facebook"><svg><use href="#i-fb"/></svg></a>
+      </div>
+    </div>
+    <div class="row2">
+      <div><h4>Book</h4><ul><li><a href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Book on Airbnb</a></li><li><a href="https://www.vrbo.com/305289ha" target="_blank" rel="noopener">Book on Vrbo</a></li><li><a href="mailto:jenna@chaletsocial.com?subject=Chalet%20Social%20booking%20inquiry">Book directly with us</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+15865573377">(586) 557-3377</a></li><li><a href="mailto:jenna@chaletsocial.com">jenna@chaletsocial.com</a></li></ul></div>
+      <div><h4>Find us</h4><ul><li>2095 North Schuss Mountain Drive<br>Bellaire, MI 49615</li><li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=2095+North+Schuss+Mountain+Drive,+Bellaire,+MI+49615" target="_blank" rel="noopener">Get directions</a></li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Chalet Social. All rights reserved.</span><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="ctl close" type="button" id="lbClose" aria-label="Close photo"><svg><use href="#i-x"/></svg></button>
+  <button class="ctl prev" type="button" id="lbPrev" aria-label="Previous photo"><svg><use href="#i-left"/></svg></button>
+  <button class="ctl next" type="button" id="lbNext" aria-label="Next photo"><svg><use href="#i-right"/></svg></button>
+</dialog>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+  /* Page-load sequence */
+  const photo = $('.hero .photo'); let started = false;
+  const go = () => { if (started) return; started = true; requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('lit'))); };
+  if (reduce) root.classList.add('lit');
+  else if (photo.complete) go(); else { photo.addEventListener('load', go, {once:true}); setTimeout(go, 2000); }
+
+  /* Header */
+  const top = $('#top'), menu = top.querySelector('.menu-btn');
+  const onHeader = () => top.classList.toggle('solid', scrollY > 40 || top.classList.contains('open'));
+  menu.addEventListener('click', () => {
+    const open = top.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open); menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); onHeader();
+  });
+  $$('#nav a').forEach(a => a.addEventListener('click', () => { top.classList.remove('open'); menu.setAttribute('aria-expanded', false); onHeader(); }));
+  addEventListener('scroll', onHeader, {passive:true}); onHeader();
+
+  /* Bedroom tabs (arrow keys move between tabs) */
+  const tabs = $$('[role=tab]');
+  const select = (t, focus) => {
+    tabs.forEach(x => {
+      const on = x === t, p = document.getElementById(x.getAttribute('aria-controls'));
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      p.hidden = !on; p.classList.remove('show');
+      if (on && !reduce) { void p.offsetWidth; p.classList.add('show'); }
+    });
+    if (focus) t.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (e.key === 'Home') { e.preventDefault(); select(tabs[0], true); }
+      else if (e.key === 'End') { e.preventDefault(); select(tabs[tabs.length - 1], true); }
+      else if (d) { e.preventDefault(); select(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+
+  /* Bedroom photos: thumbnails and previous/next arrows swap the main photo */
+  const svgUse = id => `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
+  $$('.room-panel').forEach(panel => {
+    const zoom = panel.querySelector('.main'), main = zoom.querySelector('img');
+    const thumbs = [...panel.querySelectorAll('.thumb')];
+    const name = zoom.dataset.cap;
+    panel.photos = thumbs.length ? thumbs.map(t => ({src: t.dataset.src, alt: t.dataset.alt, cap: name}))
+                                 : [{src: main.getAttribute('src'), alt: main.alt, cap: name}];
+    panel.current = 0;
+    const box = document.createElement('div'); box.className = 'mwrap';
+    zoom.replaceWith(box); box.append(zoom);
+    let count = null;
+    if (panel.photos.length > 1) {
+      box.insertAdjacentHTML('beforeend',
+        `<button class="pn prev" type="button" aria-label="Previous ${name} photo">${svgUse('i-left')}</button>` +
+        `<button class="pn next" type="button" aria-label="Next ${name} photo">${svgUse('i-right')}</button>` +
+        `<span class="count" aria-live="polite"></span>`);
+      count = box.querySelector('.count');
+      box.querySelector('.prev').addEventListener('click', () => panel.go(panel.current - 1));
+      box.querySelector('.next').addEventListener('click', () => panel.go(panel.current + 1));
+    }
+    panel.go = (i, instant) => {
+      const n = panel.photos.length; i = (i + n) % n; panel.current = i;
+      thumbs.forEach((t, k) => t.setAttribute('aria-pressed', k === i));
+      if (count) count.textContent = `${i + 1} / ${n}`;
+      const p = panel.photos[i];
+      if (main.getAttribute('src') === p.src) return;
+      const swap = () => { main.src = p.src; main.alt = p.alt; main.classList.remove('swap'); };
+      if (reduce || instant) swap(); else { main.classList.add('swap'); setTimeout(swap, 250); }
+    };
+    thumbs.forEach((t, k) => t.addEventListener('click', () => panel.go(k)));
+    panel.go(0, true);
+  });
+
+  /* Kitchen filter */
+  const items = $$('#kgrid > li');
+  $$('[data-filter]').forEach(b => b.addEventListener('click', () => {
+    $$('[data-filter]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const f = b.dataset.filter;
+    items.forEach(li => {
+      const show = f === 'all' || li.dataset.cat === f;
+      li.classList.toggle('out', !show); li.classList.remove('in');
+      if (show && !reduce) { void li.offsetWidth; li.classList.add('in'); }
+    });
+  }));
+
+  /* Lightbox: opens any photo tile; arrows step through that room or section */
+  const lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
+  let list = [], idx = 0, opener = null, owner = null;
+  const visible = el => el.offsetParent !== null;
+  const show = i => {
+    idx = (i + list.length) % list.length;
+    const p = list[idx];
+    lbImg.src = p.src; lbImg.alt = p.alt;
+    lbCap.innerHTML = '';
+    const b = document.createElement('b'); b.textContent = p.cap || '';
+    lbCap.append(b, document.createTextNode(p.alt), document.createTextNode(list.length > 1 ? `  (${idx + 1} of ${list.length})` : ''));
+    lbImg.style.animation = 'none'; void lbImg.offsetWidth; lbImg.style.animation = '';
+    const many = list.length > 1; $('#lbPrev').hidden = !many; $('#lbNext').hidden = !many;
+    if (owner) owner.go(idx, true);   /* keep the bedroom photo in step with the viewer */
+  };
+  $$('.zoom').forEach(z => z.addEventListener('click', () => {
+    const panel = z.closest('.room-panel');
+    if (panel) { owner = panel; list = panel.photos; opener = z; show(panel.current); }
+    else {
+      owner = null;
+      const group = $$(`.zoom[data-group="${z.dataset.group}"]`).filter(visible);
+      list = group.map(g => { const im = g.querySelector('img'); return {src: im.getAttribute('src'), alt: im.alt, cap: g.dataset.cap}; });
+      opener = z; show(group.indexOf(z));
+    }
+    lb.showModal();
+  }));
+  $('#lbClose').addEventListener('click', () => lb.close());
+  $('#lbPrev').addEventListener('click', () => show(idx - 1));
+  $('#lbNext').addEventListener('click', () => show(idx + 1));
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+  lb.addEventListener('close', () => { if (opener) opener.focus(); });
+})();
+</script>
+</body>
+</html>

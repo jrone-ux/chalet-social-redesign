@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hugo Glow Weekend | Chalet Social charity weekend for Saint Hugo of the Hills</title>
+<meta name="description" content="A Friday-to-Sunday charity weekend at Chalet Social and Shanty Creek Resort in March 2027: a pizza party on the deck, the Chickadee Glow Race, a banquet party with a DJ and a tubing send-off. Every pass supports Saint Hugo of the Hills Catholic School.">
+<link rel="icon" href="../images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../images/glow-winter.jpg">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --night:#1f2414; --forest:#2f3522; --olive:#4a5230; --moss:#616a45;
+  --gold:#e0bd86; --glow:#b8864b; --gold-ink:#9a6c33; --wood:#a07a45;
+  --cream:#fcf8f1; --linen:#f1e8d8; --mist:#e4e0d2; --ink:#2b2a24; --muted:#5a5548;
+  --font:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+  --max:1240px; --gut:clamp(20px,5vw,64px);
+  --r-lg:28px; --r:20px; --r-sm:14px;
+  --shadow:0 24px 60px -28px rgba(31,36,20,.45);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 15.5px/1.7 var(--font);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+button,input,textarea{font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:12px;z-index:100;background:var(--gold);color:var(--night);padding:10px 16px;border-radius:999px;font-weight:600}
+.skip:focus{left:12px}
+.wrap{width:100%;max-width:calc(var(--max) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+section[id]{scroll-margin-top:90px}
+
+/* type */
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 12px/1.3 var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:16px}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:currentColor;flex:none}
+.on-dark .eyebrow,.hero .eyebrow{color:var(--gold)}
+h2{font:700 clamp(28px,3vw,42px)/1.15 var(--font);letter-spacing:-.02em;color:var(--night)}
+h2 em,h1 em{font-style:normal;color:var(--gold-ink)}
+.on-dark h2{color:var(--cream)} .on-dark h2 em,.hero h1 em{color:var(--gold)}
+.lede{color:var(--muted);max-width:56ch}
+.on-dark .lede{color:var(--mist)}
+.note{font-size:12.5px;color:var(--muted)}
+.on-dark .note{color:#b9b3a1}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:1.5px solid transparent;
+  font:600 14px/1 var(--font);text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn svg{width:16px;height:16px;flex:none;transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-gold{background:linear-gradient(135deg,#efd6a8,#d6a965);color:var(--night);box-shadow:0 10px 28px -12px rgba(214,169,101,.9)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(214,169,101,1)}
+.btn-line{border-color:var(--wood);color:var(--night);background:transparent}
+.btn-line:hover{background:var(--night);border-color:var(--night);color:var(--cream)}
+.btn-ghost{border-color:rgba(252,248,241,.35);color:var(--cream);background:transparent}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed;box-shadow:none;transform:none}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;color:var(--cream);transition:background .35s,box-shadow .35s,padding .35s;padding:18px 0}
+.top.solid{background:rgba(31,36,20,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px -18px rgba(0,0,0,.6);padding:10px 0}
+.top .wrap{display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand img{width:46px;height:46px;border-radius:10px;background:var(--cream);padding:3px;object-fit:contain}
+.brand b{display:block;font:700 18px/1.1 var(--font);letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font:500 11px/1.3 var(--font);letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.nav{display:flex;gap:30px;margin:0 auto}
+.nav a{font:500 14px/1 var(--font);text-decoration:none;padding:10px 0;position:relative;opacity:.9;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transition:transform .3s var(--ease)}
+.nav a:hover{opacity:1}
+.nav a:hover::after{transform:scaleX(1)}
+.cta{display:flex;gap:10px;flex:none}
+.top .btn{min-height:44px;padding:0 20px;font-size:13px}
+.cta .here{border-color:var(--gold);color:var(--gold)}
+.menu-btn{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(252,248,241,.35);background:transparent;color:var(--cream);cursor:pointer;place-items:center}
+.menu-btn i,.menu-btn i::before,.menu-btn i::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:transform .3s,background .2s}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0}
+.menu-btn i::before{top:-6px} .menu-btn i::after{top:6px}
+.menu-btn[aria-expanded=true] i{background:transparent}
+.menu-btn[aria-expanded=true] i::before{transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded=true] i::after{transform:translateY(-6px) rotate(-45deg)}
+.nav .m-only{display:none}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--night);color:var(--cream);
+  min-height:min(840px,calc(100svh - 60px));padding:150px 0 150px;display:flex;align-items:center;border-radius:0 0 50% 50% / 0 0 72px 72px}
+.hero .pic{position:absolute;top:0;bottom:0;right:0;width:66%;z-index:-2;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 60%}
+.hero .shade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  linear-gradient(90deg,rgba(31,36,20,.97) 0%,rgba(31,36,20,.78) 34%,rgba(31,36,20,0) 64%),
+  linear-gradient(180deg,rgba(31,36,20,.65) 0%,rgba(31,36,20,0) 24%),
+  linear-gradient(0deg,rgba(31,36,20,.5) 0%,rgba(31,36,20,0) 30%)}
+.hero-copy{max-width:640px}
+.hero h1{font:800 clamp(44px,6vw,86px)/1.02 var(--font);letter-spacing:-.035em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block}
+.hero .sub{margin-top:24px;font-size:17px;line-height:1.65;color:var(--mist);max-width:46ch}
+.hero .acts{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.tour{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font:600 14px/1 var(--font);color:var(--cream)}
+.tour i{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);transition:background .25s,color .25s}
+.tour i svg{width:16px;height:16px}
+.tour:hover i{background:var(--gold);color:var(--night)}
+
+/* facts bar overlapping the hero */
+.facts-wrap{position:relative;z-index:5;margin-top:-86px}
+.facts{background:linear-gradient(180deg,#2a3119,#1c2112);color:var(--cream);border-radius:var(--r-lg);box-shadow:0 30px 70px -30px rgba(20,24,12,.75);
+  border:1px solid rgba(224,189,134,.16);padding:26px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{display:flex;align-items:center;gap:16px;padding:4px 24px;min-width:0;position:relative}
+.fact+.fact::before{content:"";position:absolute;left:0;top:8%;bottom:8%;width:1px;background:rgba(252,248,241,.14)}
+.ic{width:50px;height:50px;flex:none;border-radius:50%;background:rgba(224,189,134,.12);color:var(--gold);display:grid;place-items:center}
+.ic svg{width:23px;height:23px}
+.fact b{display:block;font:700 16px/1.3 var(--font)}
+.fact div>span{display:block;font:500 12.5px/1.4 var(--font);color:#c9c4b3;margin-top:2px}
+
+/* sections */
+.sec{padding:clamp(80px,9vw,120px) 0 0}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;margin-bottom:40px}
+
+/* intro split */
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4.6fr) minmax(0,2.6fr);gap:clamp(28px,4vw,60px);align-items:center}
+.split .ph{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:5/4}
+.split .ph img{width:100%;height:100%;object-fit:cover}
+.split .txt .lede+.lede{margin-top:14px}
+.split .host{margin-top:22px;padding-left:18px;border-left:2px solid var(--gold);font:600 14px/1.5 var(--font);color:var(--ink)}
+.perks{display:flex;flex-direction:column;gap:22px}
+.perks li{display:flex;align-items:center;gap:16px;font:600 14px/1.35 var(--font);color:var(--ink)}
+.perk-ic{width:58px;height:58px;flex:none;border-radius:50%;background:var(--linen);color:var(--gold-ink);display:grid;place-items:center}
+.perk-ic svg{width:24px;height:24px}
+
+/* schedule */
+.days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.day{background:var(--night);color:var(--cream);border-radius:var(--r);padding:26px 24px 28px;box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.day::after{content:"";position:absolute;right:-60px;top:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(224,189,134,.16),transparent 70%)}
+.day .when{display:inline-flex;align-self:flex-start;background:var(--gold);color:var(--night);font:700 12px/1 var(--font);padding:8px 14px;border-radius:999px;margin-bottom:22px}
+.day .ic{margin-bottom:18px}
+.day h3{font:700 19px/1.3 var(--font);letter-spacing:-.01em}
+.day p{margin-top:8px;font-size:13.5px;line-height:1.6;color:#c9c4b3}
+.ticks{margin-top:18px;padding-top:16px;border-top:1px solid rgba(252,248,241,.1);display:flex;flex-direction:column;gap:10px}
+.ticks li{display:flex;gap:10px;font:500 13px/1.45 var(--font);color:var(--mist)}
+.ticks svg{width:16px;height:16px;flex:none;color:var(--gold);margin-top:1px}
+.sched-note{margin-top:20px}
+
+/* race */
+.race-box{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(120% 120% at 85% 100%,#2c3420 0%,var(--night) 55%,#151a0d 100%);color:var(--cream);border-radius:var(--r-lg);
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:520px;box-shadow:var(--shadow)}
+.race-box .txt{padding:clamp(36px,5vw,64px);display:flex;flex-direction:column;justify-content:center;gap:18px;position:relative;z-index:1}
+.race-box h2{font-size:clamp(32px,3.6vw,50px)}
+.race-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:10px}
+.race-stats div{border-left:2px solid var(--gold);padding-left:14px}
+.race-stats b{display:block;font:800 22px/1.15 var(--font);letter-spacing:-.01em}
+.race-stats span{display:block;font:500 12.5px/1.4 var(--font);color:#c9c4b3;margin-top:3px}
+.race-box .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}
+.slope{position:relative;min-height:320px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.slope svg{position:absolute;inset:0;width:100%;height:100%}
+.slope .mtn{fill:#2a3119}
+.slope .mtn2{fill:#232a16}
+.slope .snow{fill:rgba(252,248,241,.07)}
+.slope .star{fill:var(--cream)}
+.slope .trail{fill:none;stroke:var(--gold);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 6px rgba(255,190,110,.9))}
+.slope .trail.t2{stroke:#f3d7a6;stroke-width:1.8;opacity:.8}
+.slope .trail.t3{stroke:#ffb36b;stroke-width:1.8;opacity:.75}
+.slope .spark{fill:#fff3d6;filter:drop-shadow(0 0 8px #ffc46e) drop-shadow(0 0 16px #ff9d3c);opacity:0}
+.slope.run .trail{stroke-dashoffset:0;transition:stroke-dashoffset 3.4s cubic-bezier(.45,.05,.35,1)}
+.slope.run .t2{transition-delay:.35s} .slope.run .t3{transition-delay:.7s}
+.slope.run .spark{opacity:1;transition:opacity .3s}
+.replay{background:none;border:0;padding:8px 0;color:var(--gold);font:600 13px/1 var(--font);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.replay svg{width:15px;height:15px}
+.replay:hover{color:var(--cream)}
+
+/* passes */
+.passes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.pass{background:#fff;border:1px solid #efe8da;border-radius:var(--r);padding:30px 28px;box-shadow:0 18px 44px -30px rgba(31,36,20,.4);display:flex;flex-direction:column;gap:6px;transition:transform .35s var(--ease),box-shadow .35s}
+.pass:hover{transform:translateY(-4px);box-shadow:0 26px 50px -30px rgba(31,36,20,.55)}
+.pass .ic{background:var(--linen);color:var(--gold-ink);margin-bottom:14px}
+.pass h3{font:700 17px/1.3 var(--font);color:var(--night)}
+.pass .price{display:flex;align-items:baseline;gap:8px;margin:8px 0 4px}
+.pass .price b{font:800 42px/1 var(--font);letter-spacing:-.03em;color:var(--night)}
+.pass .price span{font:500 13px/1 var(--font);color:var(--muted)}
+.pass p{font-size:14px;color:var(--muted)}
+.pass .btn{margin-top:auto;align-self:flex-start}
+.pass p+.btn{margin-top:22px}
+.incl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.incl div{background:var(--linen);border-radius:var(--r);padding:24px 26px;display:flex;gap:16px}
+.incl .ic{background:var(--cream);color:var(--gold-ink);width:44px;height:44px}
+.incl .ic svg{width:20px;height:20px}
+.incl b{display:block;font:700 14.5px/1.3 var(--font);color:var(--night);margin-bottom:4px}
+.incl p{font-size:14px;color:var(--muted)}
+
+/* where to stay */
+.stay .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.stay .ph{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:16/11}
+.stay .ph img{width:100%;height:100%;object-fit:cover}
+.stay ul.ticks{border-color:#e7dfcf;margin:22px 0 28px}
+.stay ul.ticks li{color:var(--ink);font-size:14px}
+.stay ul.ticks svg{color:var(--gold-ink)}
+.stay .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* auction strip */
+.auction{position:relative;overflow:hidden;isolation:isolate;background:var(--night);color:var(--cream);border-radius:var(--r-lg);padding:clamp(32px,4vw,52px) clamp(28px,4vw,56px);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.auction>img{position:absolute;right:0;top:0;height:100%;width:48%;object-fit:cover;z-index:-1;opacity:.32;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.auction .ic{width:72px;height:72px} .auction .ic svg{width:32px;height:32px}
+.auction h2{font-size:clamp(24px,2.4vw,32px)}
+.auction p{margin-top:10px;color:var(--mist);max-width:62ch;font-size:14.5px}
+
+/* sponsors */
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tier{border:1.5px solid #e7dfcf;border-radius:var(--r);padding:26px 24px;background:var(--cream);display:flex;flex-direction:column;gap:8px;position:relative;transition:border-color .3s,transform .35s var(--ease)}
+.tier:hover{border-color:var(--wood);transform:translateY(-3px)}
+.tier .new{position:absolute;top:18px;right:18px;background:var(--night);color:var(--gold);font:700 11px/1 var(--font);padding:7px 11px;border-radius:999px}
+.tier h3{font:700 16px/1.35 var(--font);color:var(--night);padding-right:40px}
+.tier b{font:800 32px/1 var(--font);letter-spacing:-.02em;color:var(--night);margin-top:6px}
+.tier span{font:600 12.5px/1.3 var(--font);color:var(--gold-ink)}
+.tiers-note{margin-top:22px;color:var(--muted);font-size:14.5px}
+.tiers-note a{color:var(--gold-ink);font-weight:600}
+
+/* register */
+.reg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.reg .side{background:var(--night);color:var(--cream);padding:clamp(32px,4.5vw,56px);display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden}
+.reg .side::after{content:"";position:absolute;left:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(224,189,134,.18),transparent 70%)}
+.reg .side .lede{font-size:14.5px}
+.reg .side a{color:var(--gold);font-weight:600}
+.reg .contact{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.reg .contact li{display:flex;align-items:center;gap:14px;font-size:14px}
+.reg .contact .ic{width:42px;height:42px} .reg .contact .ic svg{width:19px;height:19px}
+form#gwForm{padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;align-content:start}
+#gwForm .full{grid-column:1/-1}
+#gwForm label{display:block;font:600 13px/1.3 var(--font);color:var(--night);margin-bottom:7px}
+#gwForm input:not([type=checkbox]),#gwForm textarea{width:100%;min-width:0;border:1.5px solid #e4dccb;border-radius:12px;background:var(--cream);padding:13px 15px;font:500 14.5px/1.4 var(--font);color:var(--ink);transition:border-color .2s,box-shadow .2s}
+#gwForm textarea{min-height:96px;resize:vertical}
+#gwForm input:focus,#gwForm textarea:focus{outline:none;border-color:var(--wood);box-shadow:0 0 0 4px rgba(224,189,134,.25)}
+#gwForm .chk{display:flex;align-items:center;gap:12px;font:500 14px/1.4 var(--font);color:var(--ink);margin:0;cursor:pointer}
+#gwForm .chk input{width:20px;height:20px;accent-color:var(--olive);flex:none}
+#gwForm .total{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;background:var(--linen);border-radius:14px;padding:16px 20px}
+#gwForm .total span{font:600 14px/1 var(--font);color:var(--muted)}
+#gwForm .total b{font:800 28px/1 var(--font);color:var(--night);letter-spacing:-.02em}
+#gwForm .total b.bump{animation:bump .4s var(--ease)}
+@keyframes bump{40%{transform:scale(1.08);color:var(--gold-ink)}}
+#gwForm .err{grid-column:1/-1;color:#a3402a;font:600 13.5px/1.5 var(--font)}
+#gwForm .err:empty{display:none}
+#gwForm button[type=submit]{grid-column:1/-1;width:100%;min-height:56px;font-size:15px}
+#gwForm .done{grid-column:1/-1;display:none;font-size:15px;line-height:1.7;color:var(--ink)}
+#gwForm .done .pt{display:block;font:700 22px/1.3 var(--font);color:var(--night);margin-bottom:8px}
+#gwForm .done span{display:block;margin-bottom:8px}
+#gwForm .done ul{margin:8px 0 12px;padding-left:20px;list-style:disc}
+#gwForm .done .paybtn{display:inline-flex;margin:8px 0;min-height:50px;align-items:center;padding:0 26px;border-radius:999px;background:linear-gradient(135deg,#efd6a8,#d6a965);color:var(--night);font-weight:600;text-decoration:none}
+#gwForm .done small{display:block;color:var(--muted)}
+.secure{grid-column:1/-1;text-align:center;font-size:12.5px;color:var(--muted);margin-top:-6px}
+
+/* footer */
+footer{margin-top:clamp(80px,9vw,120px);background:var(--night);color:var(--mist);padding:56px 0 28px}
+footer .row1{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid rgba(252,248,241,.1)}
+footer .brand{color:var(--cream)}
+footer .fnav{display:flex;flex-wrap:wrap;gap:10px 30px}
+footer .fnav a{font:500 14px/1 var(--font);text-decoration:none;color:var(--mist)}
+footer .fnav a:hover{color:var(--gold)}
+.social{display:flex;gap:10px}
+.social a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(252,248,241,.25);display:grid;place-items:center;color:var(--cream);transition:background .2s,color .2s,border-color .2s}
+.social a:hover{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.social svg{width:18px;height:18px}
+footer .row2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:36px 0}
+footer h4{font:700 13px/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+footer .row2 li{font-size:14px;line-height:1.5;margin-bottom:10px}
+footer .row2 a{text-decoration:none}
+footer .row2 a:hover{color:var(--gold)}
+footer .legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:1px solid rgba(252,248,241,.1);font-size:13px;color:#a9a493}
+footer .legal a{text-decoration:none} footer .legal a:hover{color:var(--gold)}
+
+/* motion: page-load sequence */
+.js .hero .photo{transform:scale(1.1);filter:brightness(.8)}
+.js .hero .eyebrow,.js .hero .sub,.js .hero .acts,.js .facts{opacity:0;transform:translateY(16px)}
+.js .hero h1 .ln>span{transform:translateY(108%)}
+.js .top{opacity:0}
+.lit .hero .photo{transform:none;filter:none;transition:transform 6s cubic-bezier(.2,.6,.2,1),filter 2s ease}
+.lit .hero h1 .ln>span{transform:none;transition:transform 1.15s var(--ease)}
+.lit .hero h1 .ln:nth-child(1)>span{transition-delay:.45s}
+.lit .hero h1 .ln:nth-child(2)>span{transition-delay:.6s}
+.lit .hero .eyebrow{opacity:1;transform:none;transition:opacity .8s ease .25s,transform .8s var(--ease) .25s}
+.lit .hero .sub{opacity:1;transform:none;transition:opacity .9s ease 1s,transform .9s var(--ease) 1s}
+.lit .hero .acts{opacity:1;transform:none;transition:opacity .9s ease 1.2s,transform .9s var(--ease) 1.2s}
+.lit .facts{opacity:1;transform:none;transition:opacity 1s ease 1.4s,transform 1.1s var(--ease) 1.4s}
+.lit .top{opacity:1;transition:opacity .9s ease 1.5s,background .35s,box-shadow .35s,padding .35s}
+@media (prefers-reduced-motion:reduce){
+  .js .hero .photo,.js .hero h1 .ln>span,.js .hero .eyebrow,.js .hero .sub,.js .hero .acts,.js .facts,.js .top{opacity:1;transform:none;filter:none;transition:none}
+  .pass,.tier{transition:none}
+}
+
+/* responsive */
+@media (max-width:1180px){
+  .nav{gap:22px}
+  .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .perks{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:18px 36px}
+  .days,.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
+  .fact:nth-child(3){padding-left:24px} .fact:nth-child(3)::before{display:none}
+}
+@media (max-width:1100px){
+  .menu-btn{display:grid}
+  .cta{display:none}
+  .nav{position:absolute;top:100%;left:var(--gut);right:var(--gut);margin:8px 0 0;flex-direction:column;gap:0;padding:12px 22px;border-radius:var(--r);
+    background:rgba(31,36,20,.98);box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .3s var(--ease),visibility .25s}
+  .top.open .nav{opacity:1;visibility:visible;transform:none}
+  .nav a{padding:14px 0;border-bottom:1px solid rgba(252,248,241,.08)}
+  .nav a::after{display:none}
+  .nav .m-only{display:block;color:var(--gold)}
+  .nav a:last-child{border-bottom:0}
+  .race-box{grid-template-columns:minmax(0,1fr)}
+  .slope{min-height:300px;order:-1;-webkit-mask-image:linear-gradient(0deg,transparent,#000 30%);mask-image:linear-gradient(0deg,transparent,#000 30%)}
+  .reg{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  .hero{padding:0 0 150px;min-height:0;display:block;border-radius:0 0 50% 50% / 0 0 40px 40px}
+  .hero .pic{position:relative;width:100%;height:min(78vw,460px);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+  .hero .shade{background:linear-gradient(180deg,rgba(31,36,20,.6) 0%,rgba(31,36,20,0) 18%)}
+  .hero-copy{margin-top:-70px;position:relative}
+  .facts-wrap{margin-top:-110px}
+  .split,.stay .grid{grid-template-columns:minmax(0,1fr)}
+  .perks{flex-direction:column}
+  .passes,.incl{grid-template-columns:minmax(0,1fr)}
+  .auction{grid-template-columns:minmax(0,1fr)}
+  .auction>img{width:100%;opacity:.18}
+  footer .row2{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .facts{grid-template-columns:minmax(0,1fr);padding:10px 14px}
+  .fact{padding:16px 8px} .fact:nth-child(3){padding-left:8px}
+  .fact+.fact::before{display:block;left:8px;right:8px;top:0;bottom:auto;width:auto;height:1px}
+  .days,.tiers{grid-template-columns:minmax(0,1fr)}
+  form#gwForm{grid-template-columns:minmax(0,1fr)}
+  .brand small{display:none}
+  .race-stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-pizza" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 11h.01"/><path d="M11 15h.01"/><path d="M16 16h.01"/><path d="m2 16 20 6-6-20A20 20 0 0 0 2 16"/><path d="M5.71 17.11a17.04 17.04 0 0 1 11.4-11.4"/></symbol>
+  <symbol id="i-ski" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/><path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19"/></symbol>
+  <symbol id="i-dinner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+  <symbol id="i-tube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6 8.5 8.5M18.4 5.6l-2.9 2.9"/></symbol>
+  <symbol id="i-band" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></symbol>
+  <symbol id="i-adult" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-child" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></symbol>
+  <symbol id="i-gavel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8"/><path d="m16 16 6-6"/><path d="m8 8 6-6"/><path d="m9 7 8 8"/><path d="m21 11-8-8"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Chalet Social home"><img src="../images/logo.png" alt=""><span><b>Chalet Social</b><small>Schuss Mountain, Michigan</small></span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about-2/">About</a>
+      <a href="/accommodations-2/">Accommodations</a>
+      <a href="/amenities/">Amenities</a>
+      <a href="/experiences/">Experiences</a>
+      <a href="/contact/">Contact</a>
+      <a class="m-only" href="/glow-weekend/" aria-current="page">Hugo Glow Weekend</a>
+      <a class="m-only" href="#register">Register now</a>
+    </nav>
+    <div class="cta">
+      <a class="btn btn-ghost here" href="/glow-weekend/" aria-current="page">Hugo Glow Weekend</a>
+      <a class="btn btn-gold" href="#register">Register now</a>
+    </div>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="pic"><img class="photo" src="../images/glow-winter.jpg" alt="Guests in ski gear walking out from the snowy log cabin, friends gathered around the fire pit behind them"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">A benefit for Saint Hugo of the Hills Catholic School</p>
+        <h1 id="hero-title"><span class="ln"><span>Hugo <em>Glow</em></span></span><span class="ln"><span>Weekend</span></span></h1>
+        <p class="sub">A Friday-to-Sunday charity weekend at Chalet Social and Shanty Creek Resort in March 2027. Pizza on the deck, a glow race down the mountain, a banquet party and a tubing send-off.</p>
+        <div class="acts">
+          <a class="btn btn-gold" href="#register">Register now <svg><use href="#i-arrow"/></svg></a>
+          <a class="tour" href="#schedule"><i><svg><use href="#i-down"/></svg></i>See the schedule</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key facts -->
+  <div class="wrap facts-wrap">
+    <div class="facts" role="list" aria-label="Weekend at a glance">
+      <!-- TODO: replace "Exact dates coming soon" once Ryan confirms the weekend -->
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-cal"/></svg></span><div><b>March 2027</b><span>Friday to Sunday, exact dates coming soon</span></div></div>
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-pin"/></svg></span><div><b>Shanty Creek</b><span>Chalet Social, Bellaire, Michigan</span></div></div>
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-users"/></svg></span><div><b>Up to 200 guests</b><span>Families, friends and all ski levels</span></div></div>
+      <div class="fact" role="listitem"><span class="ic" aria-hidden="true"><svg><use href="#i-heart"/></svg></span><div><b>$10,000+ goal</b><span>Raised for Saint Hugo of the Hills</span></div></div>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <section class="sec" aria-labelledby="intro-title">
+    <div class="wrap split">
+      <div class="ph"><img src="../images/glow-night.jpg" alt="Friends around the stone fire pit at night in front of the lit log cabin" loading="lazy"></div>
+      <div class="txt">
+        <p class="eyebrow">A charity weekend</p>
+        <h2 id="intro-title">Three days on the mountain, <em>all for a good cause</em></h2>
+        <p class="lede" style="margin-top:20px">Chalet Social is opening its doors for a full weekend at Shanty Creek: a pizza party with a DJ on our deck, a glow race down the mountain, a banquet party at the Lakeside hotel and a tubing send-off.</p>
+        <p class="lede">Every weekend pass, race entry and auction bid supports Saint Hugo of the Hills Catholic School.</p>
+        <p class="host">Hosted by Ryan and Jenna Angott</p>
+      </div>
+      <ul class="perks">
+        <li><span class="perk-ic" aria-hidden="true"><svg><use href="#i-band"/></svg></span>One wristband for every hosted event</li>
+        <li><span class="perk-ic" aria-hidden="true"><svg><use href="#i-users"/></svg></span>Families and all ski levels welcome</li>
+        <li><span class="perk-ic" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>Every pass supports Saint Hugo</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="sec" id="schedule" aria-labelledby="sched-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">The weekend</p>
+          <h2 id="sched-title">What's <em>happening</em></h2>
+        </div>
+        <p class="lede">One wristband gets you into every hosted event, all weekend long.</p>
+      </div>
+      <div class="days">
+        <article class="day">
+          <span class="when">Friday night</span>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-pizza"/></svg></span>
+          <h3>The Ultimate Pizza Party</h3>
+          <p>Arrive, settle in and kick off the weekend at Chalet Social.</p>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>DJ entertainment on our deck</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pizza and breadsticks for all</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Open bar for adults, drinks for kids</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Bounce house in the driveway</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Bonfire, s'mores and hot chocolate</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Fireworks to close the night</li>
+          </ul>
+        </article>
+        <article class="day">
+          <span class="when">Saturday, 5:00 PM</span>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-ski"/></svg></span>
+          <h3>Ski Day + Glow Race*</h3>
+          <p>Ski all day while the chalet stays open as base camp. At dusk, the glow race begins.</p>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Bonfire, hot chocolate and a DJ all afternoon</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>The Chickadee Glow Race at 5:00 PM*</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Glow gear and sparklers down the mountain</li>
+          </ul>
+        </article>
+        <article class="day">
+          <span class="when">Saturday night</span>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-dinner"/></svg></span>
+          <h3>Banquet Party</h3>
+          <p>A buffet dinner for all guests at the Lakeside hotel at Shanty Creek, with DJ entertainment.</p>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Buffet dinner included with your pass</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>DJ entertainment and dancing</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Open bar for adults</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Sponsor and school recognition</li>
+          </ul>
+        </article>
+        <article class="day">
+          <span class="when">Sunday, 10 AM to noon</span>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-tube"/></svg></span>
+          <h3>Tube Park Send-Off</h3>
+          <p>A relaxed, family-friendly close to the weekend.</p>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Tube park time for guests</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Head home at your own pace</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note sched-note">*The glow race is still pending approval from Schuss Mountain.</p>
+    </div>
+  </section>
+
+  <!-- Signature event -->
+  <section class="sec" aria-labelledby="race-title">
+    <div class="wrap">
+      <div class="race-box on-dark">
+        <div class="txt">
+          <p class="eyebrow">The signature event</p>
+          <h2 id="race-title">The Chickadee <em>Glow Race*</em></h2>
+          <p class="lede">As dusk falls on Saturday, racers in glow gear carry sparklers down our private run at Chickadee. Dads, moms and kids of any skill level can race. It's the moment everyone will be filming.</p>
+          <div class="race-stats">
+            <div><b>$25</b><span>Per racer, added to any pass</span></div>
+            <div><b>5:00 PM</b><span>Saturday, as dusk falls</span></div>
+            <div><b>All ages</b><span>Any skill level welcome</span></div>
+            <div><b>Grand prize</b><span>Details to be announced</span></div>
+          </div>
+          <div class="row">
+            <a class="btn btn-gold" href="#register">Add a racer <svg><use href="#i-arrow"/></svg></a>
+            <button class="replay" type="button" id="replay" hidden><svg aria-hidden="true"><use href="#i-replay"/></svg>Run the race again</button>
+          </div>
+          <p class="note">*Pending approval from Schuss Mountain.</p>
+        </div>
+        <div class="slope" id="slope" aria-hidden="true">
+          <svg viewBox="0 0 600 520" preserveAspectRatio="xMidYMax slice">
+            <circle class="star" cx="120" cy="70" r="1.4" opacity=".7"/><circle class="star" cx="260" cy="40" r="1" opacity=".5"/><circle class="star" cx="430" cy="90" r="1.3" opacity=".6"/><circle class="star" cx="540" cy="50" r="1" opacity=".5"/><circle class="star" cx="350" cy="130" r=".9" opacity=".4"/>
+            <path class="mtn2" d="M0 330 L120 250 L210 300 L330 170 L420 240 L520 190 L600 230 L600 520 L0 520Z"/>
+            <path class="mtn" d="M0 420 L90 360 L170 390 L300 140 L380 230 L470 200 L600 300 L600 520 L0 520Z"/>
+            <path class="snow" d="M300 140 L340 190 L318 186 L300 205 L280 184 L262 196Z"/>
+            <path class="trail" id="tr1" pathLength="1" d="M300 150 C 330 200, 270 230, 300 280 S 360 340, 320 400 S 260 470, 300 520"/>
+            <path class="trail t2" id="tr2" pathLength="1" d="M306 156 C 360 210, 320 250, 360 300 S 420 370, 400 430 S 380 490, 420 520"/>
+            <path class="trail t3" id="tr3" pathLength="1" d="M294 156 C 250 210, 280 250, 240 300 S 190 360, 220 420 S 250 480, 200 520"/>
+            <circle class="spark" r="5"><animateMotion class="mv" dur="3.4s" begin="indefinite" fill="freeze" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 .05 .35 1"><mpath href="#tr1"/></animateMotion></circle>
+            <circle class="spark" r="4"><animateMotion class="mv" dur="3.4s" begin="indefinite" fill="freeze" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 .05 .35 1"><mpath href="#tr2"/></animateMotion></circle>
+            <circle class="spark" r="4"><animateMotion class="mv" dur="3.4s" begin="indefinite" fill="freeze" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 .05 .35 1"><mpath href="#tr3"/></animateMotion></circle>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Passes -->
+  <section class="sec" id="passes" aria-labelledby="pass-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Passes</p>
+          <h2 id="pass-title">Choose your <em>weekend pass</em></h2>
+        </div>
+        <p class="lede">Pay securely by card when you register. Spaces are limited to 200 guests.</p>
+      </div>
+      <div class="passes">
+        <div class="pass">
+          <span class="ic" aria-hidden="true"><svg><use href="#i-adult"/></svg></span>
+          <h3>Adult Weekend Pass</h3>
+          <div class="price"><b>$200</b><span>per adult</span></div>
+          <p>Every hosted event, including the open bar and the banquet party buffet.</p>
+          <a class="btn btn-gold" href="#register">Choose adult pass <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="pass">
+          <span class="ic" aria-hidden="true"><svg><use href="#i-child"/></svg></span>
+          <h3>Child Weekend Pass</h3>
+          <div class="price"><b>$50</b><span>per child</span></div>
+          <p>Every hosted event, with kids' drinks, the bounce house and tubing.</p>
+          <a class="btn btn-line" href="#register">Choose child pass <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="pass">
+          <span class="ic" aria-hidden="true"><svg><use href="#i-spark"/></svg></span>
+          <h3>Glow Race Entry*</h3>
+          <div class="price"><b>$25</b><span>per racer</span></div>
+          <p>An add-on for anyone racing in the Chickadee Glow Race.</p>
+          <a class="btn btn-line" href="#register">Add a racer <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="incl">
+        <div><span class="ic" aria-hidden="true"><svg><use href="#i-check"/></svg></span><p><b>Your wristband includes</b>Friday pizza party, DJ, bonfire, s'mores, fireworks, bounce house, open bar for adults, Saturday activities, the banquet party buffet and Sunday tubing.</p></div>
+        <div><span class="ic" aria-hidden="true"><svg><use href="#i-x"/></svg></span><p><b>Not included</b>Lift tickets and your room. See where to stay below for the Shanty Creek room block.</p></div>
+      </div>
+      <p class="note" style="margin-top:16px">*The glow race is still pending approval from Schuss Mountain.</p>
+    </div>
+  </section>
+
+  <!-- Where to stay -->
+  <section class="sec stay" id="stay" aria-labelledby="stay-title">
+    <div class="wrap grid">
+      <div class="ph"><img src="../images/shanty.jpg" alt="Aerial view of Shanty Creek Resort with Lake Bellaire beyond" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">Where to stay</p>
+        <h2 id="stay-title">A room block at <em>Shanty Creek</em></h2>
+        <p class="lede" style="margin-top:18px">We've set aside a block of rooms at Shanty Creek Resort for Glow Weekend guests, so you can stay steps from the slopes and the banquet party.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Rooms held for Glow Weekend guests</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>The banquet party is at the resort's Lakeside hotel</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Minutes from Chalet Social and the Chickadee run</li>
+        </ul>
+        <div class="row">
+          <!-- TODO: set href to Ryan's Shanty Creek room-block landing page and remove aria-disabled -->
+          <a class="btn btn-gold" id="roomBlock" href="#stay" aria-disabled="true">Book the room block <svg><use href="#i-arrow"/></svg></a>
+          <span class="note">Booking link coming soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Silent auction -->
+  <section class="sec" aria-labelledby="auction-title">
+    <div class="wrap">
+      <div class="auction on-dark">
+        <img src="../images/front-lit.jpg" alt="" loading="lazy">
+        <span class="ic" aria-hidden="true"><svg><use href="#i-gavel"/></svg></span>
+        <div>
+          <p class="eyebrow" style="margin-bottom:10px">All weekend</p>
+          <h2 id="auction-title">Silent auction</h2>
+          <p>Bid on donated getaway stays, including vacation homes and resort packages, all weekend in the Chalet Social basement. Each item has photos, available dates and a starting bid. Every item is donated, so every dollar bid goes to Saint Hugo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsors -->
+  <section class="sec" id="sponsor" aria-labelledby="sponsor-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">For businesses</p>
+          <h2 id="sponsor-title">Become a <em>sponsor</em></h2>
+        </div>
+        <p class="lede">Sponsors are recognized on signage, at events, on social media and in school communications.</p>
+      </div>
+      <div class="tiers">
+        <div class="tier"><span class="new">New</span><h3>Fireworks Sponsor</h3><b>$2,500</b><span>1 available</span></div>
+        <div class="tier"><h3>Tube Park Title Sponsor</h3><b>$2,500</b><span>1 available</span></div>
+        <div class="tier"><h3>Banquet / DJ Sponsor</h3><b>$1,000</b><span>2 available</span></div>
+        <div class="tier"><h3>Station / Activity Sponsor</h3><b>$1,000</b><span>2 available</span></div>
+      </div>
+      <p class="tiers-note">Interested? Tick "I'd like to sponsor" in the form below, or email <a href="mailto:ryanjangott@gmail.com?subject=Hugo%20Glow%20Weekend%20sponsorship">ryanjangott@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <!-- Register -->
+  <section class="sec" id="register" aria-labelledby="reg-title">
+    <div class="wrap">
+      <div class="reg">
+        <div class="side on-dark">
+          <p class="eyebrow">Register</p>
+          <h2 id="reg-title">Save <em>your spot</em></h2>
+          <p class="lede">Tell us who's coming. Spaces are limited to 200 guests.</p>
+          <p class="lede">Fill in your details, then pay securely by card on Stripe. You'll get a confirmation email and a receipt as soon as your payment goes through.</p>
+          <ul class="contact">
+            <li><span class="ic" aria-hidden="true"><svg><use href="#i-mail"/></svg></span><a href="mailto:ryanjangott@gmail.com?subject=Hugo%20Glow%20Weekend">ryanjangott@gmail.com</a></li>
+            <li><span class="ic" aria-hidden="true"><svg><use href="#i-phone"/></svg></span><a href="tel:+15865573377">(586) 557-3377</a></li>
+          </ul>
+        </div>
+        <form id="gwForm" novalidate>
+          <div class="full"><label for="g-name">Full name</label><input id="g-name" name="name" autocomplete="name" maxlength="100" required></div>
+          <div><label for="g-email">Email</label><input id="g-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+          <div><label for="g-phone">Phone</label><input id="g-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+          <div><label for="g-ad">Adult passes ($200)</label><input id="g-ad" name="adults" type="number" min="0" max="50" value="2" inputmode="numeric"></div>
+          <div><label for="g-ch">Child passes ($50)</label><input id="g-ch" name="children" type="number" min="0" max="50" value="0" inputmode="numeric"></div>
+          <div class="full"><label for="g-rc">Glow Race racers ($25 each)</label><input id="g-rc" name="racers" type="number" min="0" max="50" value="0" inputmode="numeric"></div>
+          <div class="full"><label for="g-msg">Anything we should know? (optional)</label><textarea id="g-msg" name="notes" maxlength="1500"></textarea></div>
+          <input type="text" name="website" id="g-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+          <label class="chk full"><input type="checkbox" id="g-sp" name="sponsor"> I'd like to sponsor or donate to the silent auction</label>
+          <div class="total"><span>Total to pay</span><b id="g-total" aria-live="polite">$400</b></div>
+          <p class="err" id="g-err" role="alert"></p>
+          <button class="btn btn-gold" type="submit">Register and pay</button>
+          <p class="secure">Secure card payment by Stripe</p>
+          <p class="done" id="g-done" tabindex="-1"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="row1">
+      <a class="brand" href="/"><img src="../images/logo.png" alt=""><span><b>Chalet Social</b><small>Schuss Mountain, Michigan</small></span></a>
+      <div class="social">
+        <a href="https://www.instagram.com/chalet_social/" target="_blank" rel="noopener" aria-label="Chalet Social on Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/chaletsocial/" target="_blank" rel="noopener" aria-label="Chalet Social on Facebook"><svg><use href="#i-fb"/></svg></a>
+      </div>
+    </div>
+    <div class="row2">
+      <div><h4>Book the chalet</h4><ul><li><a href="https://www.airbnb.com/rooms/9976864" target="_blank" rel="noopener">Book on Airbnb</a></li><li><a href="https://www.vrbo.com/305289ha" target="_blank" rel="noopener">Book on Vrbo</a></li><li><a href="mailto:jenna@chaletsocial.com?subject=Chalet%20Social%20booking%20inquiry">Book directly with us</a></li></ul></div>
+      <div><h4>Glow Weekend questions</h4><ul><li><a href="tel:+15865573377">(586) 557-3377</a></li><li><a href="mailto:ryanjangott@gmail.com?subject=Hugo%20Glow%20Weekend">ryanjangott@gmail.com</a></li></ul></div>
+      <div><h4>Find us</h4><ul><li>2095 North Schuss Mountain Drive<br>Bellaire, MI 49615</li><li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=2095+North+Schuss+Mountain+Drive,+Bellaire,+MI+49615" target="_blank" rel="noopener">Get directions</a></li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Chalet Social. All rights reserved.</span><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  const $ = s => document.querySelector(s);
+
+  /* Page-load sequence, once the hero photo is ready */
+  const photo = $('.hero .photo');
+  let done = false;
+  const go = () => { if (done) return; done = true; requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('lit'))); };
+  if (reduce) root.classList.add('lit');
+  else if (photo.complete) go(); else { photo.addEventListener('load', go, {once:true}); setTimeout(go, 2000); }
+
+  /* Header */
+  const top = $('#top'), menu = top.querySelector('.menu-btn');
+  const onHeader = () => top.classList.toggle('solid', scrollY > 40 || top.classList.contains('open'));
+  menu.addEventListener('click', () => {
+    const open = top.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open); menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); onHeader();
+  });
+  document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => { top.classList.remove('open'); menu.setAttribute('aria-expanded', false); onHeader(); }));
+  addEventListener('scroll', onHeader, {passive:true}); onHeader();
+
+  /* Room block button stays inert until the link is set */
+  $('#roomBlock').addEventListener('click', e => { if (e.currentTarget.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+
+  /* Glow race: three sparklers run down the slope when it comes into view; replay on request */
+  const slope = $('#slope'), replay = $('#replay');
+  const run = () => {
+    slope.classList.remove('run'); void slope.getBoundingClientRect();
+    slope.classList.add('run');
+    slope.querySelectorAll('.mv').forEach((m, i) => setTimeout(() => m.beginElement && m.beginElement(), i * 350));
+  };
+  if (reduce || !('IntersectionObserver' in window)) {
+    slope.classList.add('run');
+    slope.querySelectorAll('.trail').forEach(t => t.style.strokeDashoffset = 0);
+    slope.querySelectorAll('.spark').forEach(c => { c.style.display = 'none'; });
+  } else {
+    const io = new IntersectionObserver(([en]) => { if (!en.isIntersecting) return; run(); replay.hidden = false; io.disconnect(); }, {threshold: .5});
+    io.observe(slope);
+    replay.addEventListener('click', run);
+  }
+
+  /* Registration form (same endpoint and behaviour as the live page) */
+  const f = document.getElementById('gwForm'), byId = id => document.getElementById(id), btn = f.querySelector('button[type=submit]');
+  const n = id => Math.max(0, Math.min(50, parseInt(byId(id).value, 10) || 0));
+  const fmt = v => '$' + v.toLocaleString('en-US');
+  let last = null;
+  const calc = () => {
+    const t = n('g-ad') * 200 + n('g-ch') * 50 + n('g-rc') * 25, el = byId('g-total');
+    el.textContent = fmt(t);
+    if (last !== null && t !== last && !reduce) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
+    last = t; return t;
+  };
+  f.addEventListener('input', calc); calc();
+  if (/[?&]cancelled=1/.test(location.search)) byId('g-err').textContent = 'Your payment was cancelled, so nothing was charged. You can try again below.';
+  f.addEventListener('submit', async e => {
+    e.preventDefault(); const err = byId('g-err'), doneEl = byId('g-done'); err.textContent = '';
+    const name = byId('g-name').value.trim(), email = byId('g-email').value.trim();
+    if (!name) { err.textContent = 'Enter your full name.'; byId('g-name').focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Enter a valid email address, like name@example.com.'; byId('g-email').focus(); return; }
+    if (n('g-ad') + n('g-ch') === 0) { err.textContent = 'Add at least one adult or child pass.'; byId('g-ad').focus(); return; }
+    const data = new URLSearchParams({name, email, phone: byId('g-phone').value.trim(), adults: n('g-ad'), children: n('g-ch'), racers: n('g-rc'),
+      sponsor: byId('g-sp').checked ? 'Yes' : 'No', notes: byId('g-msg').value.trim(), website: byId('g-hp').value});
+    btn.disabled = true; btn.textContent = 'Sending…';
+    const hideForm = () => f.querySelectorAll(':scope > *').forEach(el => { if (el !== doneEl) el.style.display = 'none'; });
+    try {
+      const r = await fetch('register.php', {method: 'POST', body: data});
+      const j = await r.json();
+      if (!j.ok) throw new Error(j.error || '');
+      /* Only ever send people to Stripe's own secure pages, whatever the server replies */
+      const stripe = u => { try { const x = new URL(u); return x.protocol === 'https:' && /(^|\.)stripe\.com$/.test(x.hostname) ? x.href : null; } catch { return null; } };
+      const qty = v => Math.max(0, Math.min(50, parseInt(v, 10) || 0));
+      if (j.pay_url) {
+        const go = stripe(j.pay_url);
+        if (!go) throw new Error('');
+        btn.textContent = 'Opening secure payment…'; location.href = go; return;
+      }
+      const first = name.split(' ')[0].slice(0, 40);
+      if (j.link_url) {
+        const pay = stripe(j.link_url);
+        if (!pay) throw new Error('');
+        hideForm();
+        const el = (tag, cls, text) => { const x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; };
+        doneEl.replaceChildren();
+        doneEl.append(el('b', 'pt', "You're registered, " + first + '!'), el('span', null, 'Last step: pay securely on Stripe. On the next page, choose:'));
+        const ul = el('ul');
+        [[j.adults, 'Adult Weekend Pass ($200)'], [j.children, 'Child Weekend Pass ($50)'], [j.racers, 'Chickadee Glow Race Entry ($25)']].forEach(([q, label]) => {
+          if (qty(q) > 0) { const li = el('li'); li.append(el('b', null, String(qty(q))), document.createTextNode(' × ' + label)); ul.append(li); }
+        });
+        const tot = el('span', null, 'Total: '); tot.append(el('b', null, fmt(qty(j.adults) * 200 + qty(j.children) * 50 + qty(j.racers) * 25)));
+        const a = el('a', 'paybtn', 'Continue to secure payment'); a.href = pay;
+        doneEl.append(ul, tot, a, el('small', null, "We've also emailed you this payment link."));
+        doneEl.style.display = 'block'; doneEl.focus(); return;
+      }
+      hideForm();
+      doneEl.textContent = 'Thank you, ' + first + '! You\'re registered. A confirmation email is on its way to ' + email + '. If you don\'t see it in a few minutes, check your spam folder.';
+      doneEl.style.display = 'block'; doneEl.focus();
+    } catch (x) {
+      err.textContent = (x && x.message && x.message.length > 3 && !/JSON|fetch|Unexpected/i.test(x.message)) ? x.message
+        : 'Your registration didn\'t go through, and nothing was charged. Try again, or email ryanjangott@gmail.com.';
+      btn.disabled = false; btn.textContent = 'Register and pay';
+    }
+  });
+})();
+</script>
+</body>
+</html>
