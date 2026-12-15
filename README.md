@@ -22,7 +22,11 @@ From this folder, run:
 python -m http.server 8080
 ```
 
-Then open http://localhost:8080. The links between pages start with `/`, so open the pages through a server like this one, not by double-clicking the files.
+Then open http://localhost:8080. Open the pages through a server like this one, not by double-clicking the files. The links point to folders, and only a server opens each folder's page.
+
+There is also an online preview on GitHub Pages: https://jrone-ux.github.io/chalet-social-redesign/
+
+The links between pages are relative, so the same files work in that sub-folder preview and at the root of chaletsocial.com.
 
 The Glow Weekend registration form does not work in a preview. It sends to `register.php`, which exists only on the live server.
 
