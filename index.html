@@ -311,6 +311,7 @@ footer .legal a{text-decoration:none} footer .legal a:hover{color:var(--gold)}
   .panels{flex-direction:column;height:auto}
   .panel{flex:none;height:120px;transition:height .7s var(--ease)}
   .panel[aria-expanded=true]{height:360px}
+  .panel::after{background:linear-gradient(0deg,rgba(20,24,12,.92),rgba(20,24,12,.6) 50%,rgba(20,24,12,.05) 85%)}
 }
 @media (max-width:640px){
   .track,.rev-track{grid-auto-columns:86%;gap:16px}
