@@ -25,9 +25,11 @@ Ryan's requests come from his Loom, "Website Updates for Glow Weekend Deadline".
 - **Motion:** each hero plays one "lights come on" load animation (`.lit`). The Glow Weekend page has a sparkler trail. Respect `prefers-reduced-motion`.
 - Every page must work on a phone (390px), an iPad (768 and 1024px) and desktop with nothing running off the side.
 
-## Known pitfall
+## Known pitfalls
 
 A rule like `.card span{display:block}` also hits the round icon (`<span class="ic">`) and pushes the icon into the corner of its circle. Write such rules as `.card div>span{...}`. This bug has come up four times.
+
+On iPhone Safari, a grid item that gets its height only from `aspect-ratio` (all its content absolutely positioned) collapses to nothing when the grid uses `align-items:stretch`: Safari sizes it to the row's height, which is 0, then works out the width from that. Chrome doesn't, so checking in Chrome won't catch it. The bedroom photos on the Accommodations page did this. Give such boxes `width:100%` and `align-items:start` (or `align-self:start`), plus a padding-top fallback for browsers without `aspect-ratio`, as `.mwrap` does.
 
 ## Decisions already made
 
